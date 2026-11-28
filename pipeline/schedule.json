@@ -635,6 +635,18 @@
     "igl_emea"
    ],
    "pinned": false
+  },
+  "2026-12-27": {
+   "prompts": [
+    "sheriff_finisher",
+    "flash_ability",
+    "pink_knife",
+    "heal_ability",
+    "brazil_champions",
+    "igl_pacific",
+    "champions_2021"
+   ],
+   "pinned": false
   }
  }
 }
