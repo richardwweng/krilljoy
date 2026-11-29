@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28",
-  "data_generated": "2026-11-28",
+  "generated": "2026-11-29",
+  "data_generated": "2026-11-29",
   "game_version": "13.10.00.5893614",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -146872,15 +146872,6 @@
     }
   ],
   "schedule": {
-    "2026-11-27": [
-      "any_weapon",
-      "val_creator",
-      "fracture_callout",
-      "igl_pacific",
-      "brazil_champions",
-      "champions_2021",
-      "china"
-    ],
     "2026-11-28": [
       "classic_skin",
       "spectre_skin",
@@ -147150,6 +147141,15 @@
       "brazil_champions",
       "igl_pacific",
       "champions_2021"
+    ],
+    "2026-12-28": [
+      "red_vandal",
+      "concuss_ability",
+      "haven_callout",
+      "passive_ability",
+      "korea",
+      "canada",
+      "china"
     ]
   }
 }

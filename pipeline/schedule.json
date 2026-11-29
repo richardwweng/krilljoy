@@ -647,6 +647,18 @@
     "champions_2021"
    ],
    "pinned": false
+  },
+  "2026-12-28": {
+   "prompts": [
+    "red_vandal",
+    "concuss_ability",
+    "haven_callout",
+    "passive_ability",
+    "korea",
+    "canada",
+    "china"
+   ],
+   "pinned": false
   }
  }
 }
