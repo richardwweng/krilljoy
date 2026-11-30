@@ -659,6 +659,18 @@
     "china"
    ],
    "pinned": false
+  },
+  "2026-12-29": {
+   "prompts": [
+    "smoke_ability",
+    "slow_ability",
+    "abyss_callout",
+    "lotus_callout",
+    "madrid_2024",
+    "philippines",
+    "turkey"
+   ],
+   "pinned": false
   }
  }
 }
