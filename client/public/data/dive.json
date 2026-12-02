@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30",
-  "data_generated": "2026-11-30",
+  "generated": "2026-12-02",
+  "data_generated": "2026-12-02",
   "game_version": "13.10.00.5893614",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -146872,24 +146872,6 @@
     }
   ],
   "schedule": {
-    "2026-11-29": [
-      "odin_skin",
-      "vandal_skin",
-      "breeze_callout",
-      "corrode_callout",
-      "mibr",
-      "philippines",
-      "turkey"
-    ],
-    "2026-11-30": [
-      "bulldog_skin",
-      "stinger_skin",
-      "split_callout",
-      "igl_china",
-      "sentinels",
-      "taiwan",
-      "usa_intl"
-    ],
     "2026-12-01": [
       "sheriff_skin",
       "ares_skin",
@@ -147150,6 +147132,24 @@
       "madrid_2024",
       "philippines",
       "turkey"
+    ],
+    "2026-12-30": [
+      "movement_ability",
+      "judge_skin",
+      "wall_ability",
+      "ghost_skin",
+      "igl_china",
+      "mibr",
+      "taiwan"
+    ],
+    "2026-12-31": [
+      "initiator_ability",
+      "shorty_skin",
+      "a_callout",
+      "b_callout",
+      "sentinels",
+      "usa_intl",
+      "fpx"
     ]
   }
 }

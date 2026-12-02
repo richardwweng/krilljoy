@@ -671,6 +671,30 @@
     "turkey"
    ],
    "pinned": false
+  },
+  "2026-12-30": {
+   "prompts": [
+    "movement_ability",
+    "judge_skin",
+    "wall_ability",
+    "ghost_skin",
+    "igl_china",
+    "mibr",
+    "taiwan"
+   ],
+   "pinned": false
+  },
+  "2026-12-31": {
+   "prompts": [
+    "initiator_ability",
+    "shorty_skin",
+    "a_callout",
+    "b_callout",
+    "sentinels",
+    "usa_intl",
+    "fpx"
+   ],
+   "pinned": false
   }
  }
 }
