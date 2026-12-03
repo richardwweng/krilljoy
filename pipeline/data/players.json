@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "events": [
   {
    "page": "VCT/2026/Stage 2/Masters",
@@ -5013,7 +5013,10 @@
    "wins": [
     "VCT/2026/Stage 2/Masters"
    ],
-   "captain": [],
+   "captain": [
+    "VCT/2026/Americas_League/Stage_2",
+    "VCT/2026/Stage 2/Masters"
+   ],
    "mvps": [],
    "teams": {
     "leviatan": [
@@ -5544,7 +5547,10 @@
    "wins": [],
    "captain": [
     "VCT/2026/Champions",
+    "VCT/2026/China_League/Kickoff",
+    "VCT/2026/China_League/Stage_1",
     "VCT/2026/China_League/Stage_2",
+    "VCT/2026/Stage 1/Masters",
     "VCT/2026/Stage 2/Masters"
    ],
    "mvps": [],
@@ -7279,7 +7285,12 @@
     "VCT/2026/Stage 1/Masters"
    ],
    "wins": [],
-   "captain": [],
+   "captain": [
+    "VCT/2026/EMEA_League/Kickoff",
+    "VCT/2026/EMEA_League/Stage_1",
+    "VCT/2026/EMEA_League/Stage_2",
+    "VCT/2026/Stage 1/Masters"
+   ],
    "mvps": [],
    "teams": {
     "bblesports": [
@@ -10376,6 +10387,7 @@
      "VCT/2024/Pacific_League/Stage_2"
     ],
     "varrel": [
+     "VCT/2026/Pacific_League/Stage_1",
      "VCT/2026/Pacific_League/Stage_2"
     ]
    },
@@ -19626,7 +19638,6 @@
     "VCT/2026/Champions"
    ],
    "captain": [
-    "VCT/2026/Americas_League/Stage_2",
     "VCT/2026/Champions"
    ],
    "mvps": [
@@ -27770,6 +27781,31 @@
    "earnings": 0
   },
   {
+   "page": "FKEY",
+   "id": "FKEY",
+   "aliases": [
+    "fkey"
+   ],
+   "countries": [],
+   "events": [
+    "VCT/2026/China_League/Kickoff",
+    "VCT/2026/China_League/Stage_2"
+   ],
+   "wins": [],
+   "captain": [],
+   "mvps": [],
+   "teams": {
+    "traceesports": [
+     "VCT/2026/China_League/Kickoff",
+     "VCT/2026/China_League/Stage_2"
+    ]
+   },
+   "last_year": 2026,
+   "starter": true,
+   "has_page": false,
+   "earnings": 0
+  },
+  {
    "page": "Xlele",
    "id": "Xlele",
    "aliases": [
@@ -28113,29 +28149,6 @@
    "last_year": 2026,
    "starter": false,
    "has_page": true,
-   "earnings": 0
-  },
-  {
-   "page": "FKEY",
-   "id": "FKEY",
-   "aliases": [
-    "fkey"
-   ],
-   "countries": [],
-   "events": [
-    "VCT/2026/China_League/Stage_2"
-   ],
-   "wins": [],
-   "captain": [],
-   "mvps": [],
-   "teams": {
-    "traceesports": [
-     "VCT/2026/China_League/Stage_2"
-    ]
-   },
-   "last_year": 2026,
-   "starter": true,
-   "has_page": false,
    "earnings": 0
   },
   {

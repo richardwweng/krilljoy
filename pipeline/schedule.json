@@ -695,6 +695,18 @@
     "fpx"
    ],
    "pinned": false
+  },
+  "2027-01-01": {
+   "prompts": [
+    "contract_skin",
+    "operator_skin",
+    "controller_ability",
+    "any_map",
+    "kru",
+    "masters_winner",
+    "champions_2026"
+   ],
+   "pinned": false
   }
  }
 }

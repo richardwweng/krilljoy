@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02",
-  "data_generated": "2026-12-02",
+  "generated": "2026-12-03",
+  "data_generated": "2026-12-03",
   "game_version": "13.10.00.5893614",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -99669,7 +99669,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.8,
-          "share": 13.75,
+          "share": 12.08,
           "evidence": {
             "tier1_events": 22,
             "international_events": 12,
@@ -99692,7 +99692,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.8,
-          "share": 13.75,
+          "share": 12.08,
           "evidence": {
             "tier1_events": 18,
             "international_events": 8,
@@ -99709,6 +99709,29 @@
           }
         },
         {
+          "id": "kiNgg",
+          "aliases": [
+            "kingg"
+          ],
+          "icon": null,
+          "source": "https://liquipedia.net/valorant/KiNgg",
+          "tier": "plankton",
+          "points": 10,
+          "score": 8.8,
+          "share": 12.08,
+          "evidence": {
+            "tier1_events": 16,
+            "international_events": 6,
+            "international_wins": [
+              "Masters London 2026"
+            ],
+            "IGL at": [
+              "Masters London 2026",
+              "VCT '26 Americas Stage 2"
+            ]
+          }
+        },
+        {
           "id": "d4v41",
           "aliases": [
             "d4v41"
@@ -99718,7 +99741,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.8,
-          "share": 6.88,
+          "share": 6.04,
           "evidence": {
             "tier1_events": 25,
             "international_events": 15,
@@ -99740,7 +99763,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.8,
-          "share": 6.88,
+          "share": 6.04,
           "evidence": {
             "tier1_events": 20,
             "international_events": 10,
@@ -99762,7 +99785,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.8,
-          "share": 6.88,
+          "share": 6.04,
           "evidence": {
             "tier1_events": 18,
             "international_events": 9,
@@ -99784,7 +99807,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.8,
-          "share": 6.88,
+          "share": 6.04,
           "evidence": {
             "tier1_events": 22,
             "international_events": 12,
@@ -99806,7 +99829,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.5,
-          "share": 5.59,
+          "share": 4.9,
           "evidence": {
             "tier1_events": 3,
             "international_events": 1,
@@ -99814,8 +99837,7 @@
               "Champions 2026"
             ],
             "IGL at": [
-              "Champions 2026",
-              "VCT '26 Americas Stage 2"
+              "Champions 2026"
             ]
           }
         },
@@ -99829,7 +99851,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.2,
-          "share": 4.54,
+          "share": 3.98,
           "evidence": {
             "tier1_events": 14,
             "international_events": 5,
@@ -99851,7 +99873,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.2,
-          "share": 4.54,
+          "share": 3.98,
           "evidence": {
             "tier1_events": 22,
             "international_events": 12,
@@ -99874,7 +99896,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.8,
-          "share": 3.44,
+          "share": 3.02,
           "evidence": {
             "tier1_events": 19,
             "international_events": 9,
@@ -99896,7 +99918,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.6,
-          "share": 2.99,
+          "share": 2.63,
           "evidence": {
             "tier1_events": 21,
             "international_events": 12,
@@ -99921,7 +99943,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.3,
-          "share": 2.43,
+          "share": 2.13,
           "evidence": {
             "tier1_events": 12,
             "international_events": 8,
@@ -99944,7 +99966,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.0,
-          "share": 1.97,
+          "share": 1.73,
           "evidence": {
             "tier1_events": 8,
             "international_events": 2,
@@ -99971,7 +99993,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.0,
-          "share": 1.97,
+          "share": 1.73,
           "evidence": {
             "tier1_events": 9,
             "international_events": 5,
@@ -99991,7 +100013,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.0,
-          "share": 1.97,
+          "share": 1.73,
           "evidence": {
             "tier1_events": 4,
             "international_events": 3,
@@ -100014,7 +100036,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.8,
-          "share": 1.72,
+          "share": 1.51,
           "evidence": {
             "tier1_events": 15,
             "international_events": 6,
@@ -100034,7 +100056,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.8,
-          "share": 1.72,
+          "share": 1.51,
           "evidence": {
             "tier1_events": 15,
             "international_events": 6,
@@ -100054,7 +100076,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.8,
-          "share": 1.72,
+          "share": 1.51,
           "evidence": {
             "tier1_events": 18,
             "international_events": 9,
@@ -100075,7 +100097,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.3,
-          "share": 1.22,
+          "share": 1.07,
           "evidence": {
             "tier1_events": 13,
             "international_events": 6,
@@ -100097,7 +100119,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.3,
-          "share": 1.22,
+          "share": 1.07,
           "evidence": {
             "tier1_events": 10,
             "international_events": 4,
@@ -100119,7 +100141,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.0,
-          "share": 0.99,
+          "share": 0.87,
           "evidence": {
             "tier1_events": 9,
             "international_events": 5,
@@ -100139,7 +100161,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.8,
-          "share": 0.86,
+          "share": 0.75,
           "evidence": {
             "tier1_events": 17,
             "international_events": 8,
@@ -100161,7 +100183,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.53,
-          "share": 0.36,
+          "share": 0.31,
           "evidence": {
             "tier1_events": 14,
             "international_events": 6,
@@ -100182,7 +100204,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.33,
-          "share": 0.31,
+          "share": 0.27,
           "evidence": {
             "tier1_events": 13,
             "international_events": 5,
@@ -100202,7 +100224,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.0,
-          "share": 0.25,
+          "share": 0.22,
           "evidence": {
             "tier1_events": 12,
             "international_events": 3,
@@ -100223,7 +100245,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.0,
-          "share": 0.25,
+          "share": 0.22,
           "evidence": {
             "tier1_events": 12,
             "international_events": 3,
@@ -100243,7 +100265,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 2.93,
-          "share": 0.24,
+          "share": 0.21,
           "evidence": {
             "tier1_events": 11,
             "international_events": 3,
@@ -100265,7 +100287,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 2.93,
-          "share": 0.24,
+          "share": 0.21,
           "evidence": {
             "tier1_events": 11,
             "international_events": 3,
@@ -100288,7 +100310,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 2.93,
-          "share": 0.24,
+          "share": 0.21,
           "evidence": {
             "tier1_events": 11,
             "international_events": 3,
@@ -100308,7 +100330,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.87,
-          "share": 0.23,
+          "share": 0.2,
           "evidence": {
             "tier1_events": 10,
             "international_events": 3,
@@ -100330,7 +100352,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.8,
-          "share": 0.21,
+          "share": 0.19,
           "evidence": {
             "tier1_events": 11,
             "international_events": 2,
@@ -100350,7 +100372,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.73,
-          "share": 0.21,
+          "share": 0.18,
           "evidence": {
             "tier1_events": 10,
             "international_events": 2,
@@ -100372,7 +100394,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.73,
-          "share": 0.21,
+          "share": 0.18,
           "evidence": {
             "tier1_events": 8,
             "international_events": 3,
@@ -100392,7 +100414,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.67,
-          "share": 0.2,
+          "share": 0.17,
           "evidence": {
             "tier1_events": 9,
             "international_events": 2,
@@ -100413,7 +100435,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.6,
-          "share": 0.19,
+          "share": 0.16,
           "evidence": {
             "tier1_events": 8,
             "international_events": 2,
@@ -100433,7 +100455,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.6,
-          "share": 0.19,
+          "share": 0.16,
           "evidence": {
             "tier1_events": 8,
             "international_events": 2,
@@ -100456,7 +100478,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.6,
-          "share": 0.19,
+          "share": 0.16,
           "evidence": {
             "tier1_events": 6,
             "international_events": 3,
@@ -100464,6 +100486,9 @@
             "IGL at": [
               "Champions 2026",
               "Masters London 2026",
+              "Masters Santiago 2026",
+              "VCT '26 China Kickoff",
+              "VCT '26 China Stage 1",
               "VCT '26 China Stage 2"
             ]
           }
@@ -100478,7 +100503,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.4,
-          "share": 0.16,
+          "share": 0.14,
           "evidence": {
             "tier1_events": 7,
             "international_events": 1,
@@ -100500,7 +100525,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.4,
-          "share": 0.16,
+          "share": 0.14,
           "evidence": {
             "tier1_events": 7,
             "international_events": 1,
@@ -100522,7 +100547,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.4,
-          "share": 0.16,
+          "share": 0.14,
           "evidence": {
             "tier1_events": 9,
             "international_events": 0,
@@ -100543,7 +100568,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.4,
-          "share": 0.16,
+          "share": 0.14,
           "evidence": {
             "tier1_events": 5,
             "international_events": 2,
@@ -100567,12 +100592,35 @@
           "tier": "rare",
           "points": 60,
           "score": 2.33,
-          "share": 0.16,
+          "share": 0.14,
           "evidence": {
             "tier1_events": 6,
             "international_events": 1,
             "international_wins": [],
             "IGL at": [
+              "VCT '26 EMEA Stage 2"
+            ]
+          }
+        },
+        {
+          "id": "Rosé",
+          "aliases": [
+            "rosé"
+          ],
+          "icon": null,
+          "source": "https://liquipedia.net/valorant/Rosé",
+          "tier": "rare",
+          "points": 60,
+          "score": 2.2,
+          "share": 0.12,
+          "evidence": {
+            "tier1_events": 4,
+            "international_events": 1,
+            "international_wins": [],
+            "IGL at": [
+              "Masters Santiago 2026",
+              "VCT '26 EMEA Kickoff",
+              "VCT '26 EMEA Stage 1",
               "VCT '26 EMEA Stage 2"
             ]
           }
@@ -100587,7 +100635,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.2,
-          "share": 0.14,
+          "share": 0.12,
           "evidence": {
             "tier1_events": 4,
             "international_events": 1,
@@ -100608,10 +100656,10 @@
           ],
           "icon": null,
           "source": "https://liquipedia.net/valorant/Aluba",
-          "tier": "rare",
-          "points": 60,
+          "tier": "deep_cut",
+          "points": 85,
           "score": 2.07,
-          "share": 0.13,
+          "share": 0.11,
           "evidence": {
             "tier1_events": 4,
             "international_events": 0,
@@ -100629,10 +100677,10 @@
           ],
           "icon": null,
           "source": "https://liquipedia.net/valorant/Batujnax",
-          "tier": "rare",
-          "points": 60,
+          "tier": "deep_cut",
+          "points": 85,
           "score": 2.07,
-          "share": 0.13,
+          "share": 0.11,
           "evidence": {
             "tier1_events": 4,
             "international_events": 0,
@@ -100649,10 +100697,10 @@
           ],
           "icon": null,
           "source": "https://liquipedia.net/valorant/Lucas",
-          "tier": "rare",
-          "points": 60,
+          "tier": "deep_cut",
+          "points": 85,
           "score": 2.07,
-          "share": 0.13,
+          "share": 0.11,
           "evidence": {
             "tier1_events": 4,
             "international_events": 0,
@@ -100672,7 +100720,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.0,
-          "share": 0.12,
+          "share": 0.11,
           "evidence": {
             "tier1_events": 3,
             "international_events": 0,
@@ -100692,7 +100740,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.0,
-          "share": 0.12,
+          "share": 0.11,
           "evidence": {
             "tier1_events": 3,
             "international_events": 0,
@@ -100715,7 +100763,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.0,
-          "share": 0.12,
+          "share": 0.11,
           "evidence": {
             "tier1_events": 3,
             "international_events": 0,
@@ -100735,7 +100783,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.0,
-          "share": 0.12,
+          "share": 0.11,
           "evidence": {
             "tier1_events": 3,
             "international_events": 0,
@@ -100755,7 +100803,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.0,
-          "share": 0.12,
+          "share": 0.11,
           "evidence": {
             "tier1_events": 3,
             "international_events": 0,
@@ -100775,7 +100823,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 1.93,
-          "share": 0.12,
+          "share": 0.1,
           "evidence": {
             "tier1_events": 2,
             "international_events": 0,
@@ -100798,7 +100846,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 1.87,
-          "share": 0.11,
+          "share": 0.1,
           "evidence": {
             "tier1_events": 1,
             "international_events": 0,
@@ -100818,7 +100866,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 1.87,
-          "share": 0.11,
+          "share": 0.1,
           "evidence": {
             "tier1_events": 1,
             "international_events": 0,
@@ -100838,7 +100886,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 1.87,
-          "share": 0.11,
+          "share": 0.1,
           "evidence": {
             "tier1_events": 1,
             "international_events": 0,
@@ -100858,7 +100906,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 1.87,
-          "share": 0.11,
+          "share": 0.1,
           "evidence": {
             "tier1_events": 1,
             "international_events": 0,
@@ -100878,7 +100926,7 @@
           "tier": "one_in_a_krillion",
           "points": 100,
           "score": 1.8,
-          "share": 0.11,
+          "share": 0.09,
           "evidence": {
             "tier1_events": 6,
             "international_events": 3,
@@ -104631,13 +104679,33 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.8,
-          "share": 34.97,
+          "share": 25.91,
           "evidence": {
             "tier1_events": 18,
             "international_events": 8,
             "international_wins": [
               "Champions 2023",
               "Champions 2025"
+            ],
+            "IGL in": "VCT Americas"
+          }
+        },
+        {
+          "id": "kiNgg",
+          "aliases": [
+            "kingg"
+          ],
+          "icon": null,
+          "source": "https://liquipedia.net/valorant/KiNgg",
+          "tier": "plankton",
+          "points": 10,
+          "score": 8.8,
+          "share": 25.91,
+          "evidence": {
+            "tier1_events": 16,
+            "international_events": 6,
+            "international_wins": [
+              "Masters London 2026"
             ],
             "IGL in": "VCT Americas"
           }
@@ -104652,7 +104720,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.8,
-          "share": 17.48,
+          "share": 12.95,
           "evidence": {
             "tier1_events": 18,
             "international_events": 9,
@@ -104669,10 +104737,10 @@
           ],
           "icon": null,
           "source": "https://liquipedia.net/valorant/Erde",
-          "tier": "plankton",
-          "points": 10,
+          "tier": "schooler",
+          "points": 30,
           "score": 7.5,
-          "share": 14.2,
+          "share": 10.52,
           "evidence": {
             "tier1_events": 3,
             "international_events": 1,
@@ -104692,7 +104760,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.2,
-          "share": 11.54,
+          "share": 8.55,
           "evidence": {
             "tier1_events": 14,
             "international_events": 5,
@@ -104713,7 +104781,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.3,
-          "share": 6.18,
+          "share": 4.58,
           "evidence": {
             "tier1_events": 12,
             "international_events": 8,
@@ -104733,7 +104801,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.0,
-          "share": 5.02,
+          "share": 3.72,
           "evidence": {
             "tier1_events": 4,
             "international_events": 3,
@@ -104753,7 +104821,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.8,
-          "share": 4.37,
+          "share": 3.24,
           "evidence": {
             "tier1_events": 18,
             "international_events": 9,
@@ -104771,7 +104839,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.3,
-          "share": 3.09,
+          "share": 2.29,
           "evidence": {
             "tier1_events": 10,
             "international_events": 4,
@@ -104791,7 +104859,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.33,
-          "share": 0.79,
+          "share": 0.59,
           "evidence": {
             "tier1_events": 13,
             "international_events": 5,
@@ -104809,7 +104877,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.0,
-          "share": 0.63,
+          "share": 0.47,
           "evidence": {
             "tier1_events": 12,
             "international_events": 3,
@@ -104827,7 +104895,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.73,
-          "share": 0.52,
+          "share": 0.39,
           "evidence": {
             "tier1_events": 8,
             "international_events": 3,
@@ -104845,7 +104913,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.2,
-          "share": 0.36,
+          "share": 0.27,
           "evidence": {
             "tier1_events": 4,
             "international_events": 1,
@@ -104866,7 +104934,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 1.87,
-          "share": 0.29,
+          "share": 0.21,
           "evidence": {
             "tier1_events": 1,
             "international_events": 0,
@@ -104884,7 +104952,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 1.87,
-          "share": 0.29,
+          "share": 0.21,
           "evidence": {
             "tier1_events": 1,
             "international_events": 0,
@@ -104902,7 +104970,7 @@
           "tier": "one_in_a_krillion",
           "points": 100,
           "score": 1.8,
-          "share": 0.27,
+          "share": 0.2,
           "evidence": {
             "tier1_events": 6,
             "international_events": 3,
@@ -104927,7 +104995,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.8,
-          "share": 48.51,
+          "share": 48.27,
           "evidence": {
             "tier1_events": 22,
             "international_events": 12,
@@ -104948,7 +105016,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.8,
-          "share": 24.26,
+          "share": 24.13,
           "evidence": {
             "tier1_events": 20,
             "international_events": 10,
@@ -104969,7 +105037,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.8,
-          "share": 12.13,
+          "share": 12.07,
           "evidence": {
             "tier1_events": 19,
             "international_events": 9,
@@ -104987,7 +105055,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.8,
-          "share": 6.06,
+          "share": 6.03,
           "evidence": {
             "tier1_events": 15,
             "international_events": 6,
@@ -105005,7 +105073,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.3,
-          "share": 4.29,
+          "share": 4.27,
           "evidence": {
             "tier1_events": 13,
             "international_events": 6,
@@ -105058,12 +105126,30 @@
           ],
           "icon": null,
           "source": "https://liquipedia.net/valorant/Flickless",
-          "tier": "rare",
-          "points": 60,
+          "tier": "schooler",
+          "points": 30,
           "score": 2.33,
           "share": 0.55,
           "evidence": {
             "tier1_events": 6,
+            "international_events": 1,
+            "international_wins": [],
+            "IGL in": "VCT EMEA"
+          }
+        },
+        {
+          "id": "Rosé",
+          "aliases": [
+            "rosé"
+          ],
+          "icon": null,
+          "source": "https://liquipedia.net/valorant/Rosé",
+          "tier": "rare",
+          "points": 60,
+          "score": 2.2,
+          "share": 0.5,
+          "evidence": {
+            "tier1_events": 4,
             "international_events": 1,
             "international_wins": [],
             "IGL in": "VCT EMEA"
@@ -105080,7 +105166,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.07,
-          "share": 0.46,
+          "share": 0.45,
           "evidence": {
             "tier1_events": 4,
             "international_events": 0,
@@ -105098,7 +105184,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.0,
-          "share": 0.44,
+          "share": 0.43,
           "evidence": {
             "tier1_events": 3,
             "international_events": 0,
@@ -105116,7 +105202,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.0,
-          "share": 0.44,
+          "share": 0.43,
           "evidence": {
             "tier1_events": 3,
             "international_events": 0,
@@ -105134,7 +105220,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.0,
-          "share": 0.44,
+          "share": 0.43,
           "evidence": {
             "tier1_events": 3,
             "international_events": 0,
@@ -105152,7 +105238,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 1.93,
-          "share": 0.42,
+          "share": 0.41,
           "evidence": {
             "tier1_events": 2,
             "international_events": 0,
@@ -105170,7 +105256,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 1.87,
-          "share": 0.4,
+          "share": 0.39,
           "evidence": {
             "tier1_events": 1,
             "international_events": 0,
@@ -105188,7 +105274,7 @@
           "tier": "one_in_a_krillion",
           "points": 100,
           "score": 1.87,
-          "share": 0.4,
+          "share": 0.39,
           "evidence": {
             "tier1_events": 1,
             "international_events": 0,
@@ -118251,7 +118337,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 2.58,
-          "share": 0.31,
+          "share": 0.3,
           "evidence": {
             "tier1_events": 6,
             "international_events": 1,
@@ -118275,7 +118361,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 2.58,
-          "share": 0.31,
+          "share": 0.3,
           "evidence": {
             "tier1_events": 6,
             "international_events": 1,
@@ -119000,6 +119086,27 @@
           }
         },
         {
+          "id": "FKEY",
+          "aliases": [
+            "fkey"
+          ],
+          "icon": null,
+          "source": "https://liquipedia.net/valorant/FKEY",
+          "tier": "rare",
+          "points": 60,
+          "score": 2.03,
+          "share": 0.21,
+          "evidence": {
+            "tier1_events": 2,
+            "international_events": 0,
+            "international_wins": [],
+            "VCT China events": [
+              "VCT '26 China Kickoff",
+              "VCT '26 China Stage 2"
+            ]
+          }
+        },
+        {
           "id": "glacier",
           "aliases": [
             "glacier"
@@ -119214,26 +119321,6 @@
             "international_wins": [],
             "VCT China events": [
               "VCT '26 China Stage 1"
-            ]
-          }
-        },
-        {
-          "id": "FKEY",
-          "aliases": [
-            "fkey"
-          ],
-          "icon": null,
-          "source": "https://liquipedia.net/valorant/FKEY",
-          "tier": "rare",
-          "points": 60,
-          "score": 1.92,
-          "share": 0.19,
-          "evidence": {
-            "tier1_events": 1,
-            "international_events": 0,
-            "international_wins": [],
-            "VCT China events": [
-              "VCT '26 China Stage 2"
             ]
           }
         },
@@ -146872,15 +146959,6 @@
     }
   ],
   "schedule": {
-    "2026-12-01": [
-      "sheriff_skin",
-      "ares_skin",
-      "any_agent",
-      "champions_2026",
-      "kru",
-      "masters_winner",
-      "fpx"
-    ],
     "2026-12-02": [
       "ultra_skin",
       "premium_skin",
@@ -147150,6 +147228,15 @@
       "sentinels",
       "usa_intl",
       "fpx"
+    ],
+    "2027-01-01": [
+      "contract_skin",
+      "operator_skin",
+      "controller_ability",
+      "any_map",
+      "kru",
+      "masters_winner",
+      "champions_2026"
     ]
   }
 }
