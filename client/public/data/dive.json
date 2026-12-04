@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03",
-  "data_generated": "2026-12-03",
+  "generated": "2026-12-04",
+  "data_generated": "2026-12-04",
   "game_version": "13.10.00.5893614",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -146959,15 +146959,6 @@
     }
   ],
   "schedule": {
-    "2026-12-02": [
-      "ultra_skin",
-      "premium_skin",
-      "sunset_callout",
-      "played_emea",
-      "usa",
-      "champions_2024",
-      "brazil"
-    ],
     "2026-12-03": [
       "marshal_skin",
       "sheriff_vp",
@@ -147237,6 +147228,15 @@
       "kru",
       "masters_winner",
       "champions_2026"
+    ],
+    "2027-01-02": [
+      "phantom_skin",
+      "outlaw_skin",
+      "bind_callout",
+      "ascent_callout",
+      "played_emea",
+      "champions_2024",
+      "usa"
     ]
   }
 }

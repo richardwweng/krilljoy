@@ -707,6 +707,18 @@
     "champions_2026"
    ],
    "pinned": false
+  },
+  "2027-01-02": {
+   "prompts": [
+    "phantom_skin",
+    "outlaw_skin",
+    "bind_callout",
+    "ascent_callout",
+    "played_emea",
+    "champions_2024",
+    "usa"
+   ],
+   "pinned": false
   }
  }
 }
