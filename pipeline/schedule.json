@@ -731,6 +731,18 @@
     "toronto_2025"
    ],
    "pinned": false
+  },
+  "2027-01-04": {
+   "prompts": [
+    "melee_skin",
+    "mid_callout",
+    "icebox_callout",
+    "name_z",
+    "earn_team_500k",
+    "name_digit",
+    "earn_player_250k"
+   ],
+   "pinned": false
   }
  }
 }

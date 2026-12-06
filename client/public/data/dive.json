@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05",
-  "data_generated": "2026-12-05",
+  "generated": "2026-12-06",
+  "data_generated": "2026-12-06",
   "game_version": "13.10.00.5893614",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -146959,15 +146959,6 @@
     }
   ],
   "schedule": {
-    "2026-12-04": [
-      "team_digit",
-      "name_digit",
-      "phantom_finisher",
-      "gun_2000",
-      "vandal_finisher",
-      "name_z",
-      "earn_team_500k"
-    ],
     "2026-12-05": [
       "duelist_ult",
       "trap_ability",
@@ -147237,6 +147228,15 @@
       "brazil",
       "thailand",
       "toronto_2025"
+    ],
+    "2027-01-04": [
+      "melee_skin",
+      "mid_callout",
+      "icebox_callout",
+      "name_z",
+      "earn_team_500k",
+      "name_digit",
+      "earn_player_250k"
     ]
   }
 }
