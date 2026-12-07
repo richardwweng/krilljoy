@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06",
-  "data_generated": "2026-12-06",
+  "generated": "2026-12-07",
+  "data_generated": "2026-12-07",
   "game_version": "13.10.00.5893614",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -146959,15 +146959,6 @@
     }
   ],
   "schedule": {
-    "2026-12-05": [
-      "duelist_ult",
-      "trap_ability",
-      "earn_player_250k",
-      "earn_player_100k",
-      "gold_skin",
-      "pink_skin",
-      "name_q"
-    ],
     "2026-12-06": [
       "sheriff_finisher",
       "info_ability",
@@ -147237,6 +147228,15 @@
       "earn_team_500k",
       "name_digit",
       "earn_player_250k"
+    ],
+    "2027-01-05": [
+      "sentinel_ability",
+      "summit_callout",
+      "exclusive_skin",
+      "any_weapon",
+      "team_digit",
+      "earn_player_100k",
+      "played_americas"
     ]
   }
 }

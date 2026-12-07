@@ -743,6 +743,18 @@
     "earn_player_250k"
    ],
    "pinned": false
+  },
+  "2027-01-05": {
+   "prompts": [
+    "sentinel_ability",
+    "summit_callout",
+    "exclusive_skin",
+    "any_weapon",
+    "team_digit",
+    "earn_player_100k",
+    "played_americas"
+   ],
+   "pinned": false
   }
  }
 }
