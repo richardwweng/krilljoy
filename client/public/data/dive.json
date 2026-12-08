@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07",
-  "data_generated": "2026-12-07",
+  "generated": "2026-12-08",
+  "data_generated": "2026-12-08",
   "game_version": "13.10.00.5893614",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -146959,15 +146959,6 @@
     }
   ],
   "schedule": {
-    "2026-12-06": [
-      "sheriff_finisher",
-      "info_ability",
-      "name_x",
-      "purple_phantom",
-      "gun_under_1000",
-      "vct_igl",
-      "played_americas"
-    ],
     "2026-12-07": [
       "heal_ability",
       "red_vandal",
@@ -147237,6 +147228,15 @@
       "team_digit",
       "earn_player_100k",
       "played_americas"
+    ],
+    "2027-01-06": [
+      "fracture_callout",
+      "guardian_skin",
+      "pearl_callout",
+      "name_q",
+      "vct_igl",
+      "name_x",
+      "korea_masters"
     ]
   }
 }
