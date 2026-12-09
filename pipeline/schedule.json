@@ -767,6 +767,18 @@
     "korea_masters"
    ],
    "pinned": false
+  },
+  "2027-01-07": {
+   "prompts": [
+    "duelist_ability",
+    "val_creator",
+    "spectre_skin",
+    "champions_2022",
+    "japan",
+    "played_pacific",
+    "team_secret"
+   ],
+   "pinned": false
   }
  }
 }
