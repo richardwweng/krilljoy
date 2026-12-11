@@ -779,6 +779,18 @@
     "team_secret"
    ],
    "pinned": false
+  },
+  "2027-01-08": {
+   "prompts": [
+    "odin_skin",
+    "classic_skin",
+    "corrode_callout",
+    "played_china",
+    "champions_winner",
+    "vct_mvp",
+    "igl_americas"
+   ],
+   "pinned": false
   }
  }
 }

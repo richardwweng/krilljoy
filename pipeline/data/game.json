@@ -1,5 +1,5 @@
 {
- "game_version": "13.10.00.5893614",
+ "game_version": "13.11.00.6022148",
  "source": "valorant-api.com",
  "pools": {
   "agents": [
@@ -2575,7 +2575,7 @@
       "1,000+ credits",
       "2,000+ credits"
      ],
-     "wall_penetration": "Medium"
+     "wall_penetration": "High"
     },
     "score": 5
    },
@@ -5861,7 +5861,7 @@
       "Finisher"
      ]
     },
-    "score": 21.25
+    "score": 22.5
    },
    {
     "id": "XERØFANG Vandal",
@@ -7337,6 +7337,33 @@
     "score": 4.25
    },
    {
+    "id": "Prime Warden",
+    "aliases": [
+     "prime",
+     "prime warden",
+     "primewarden",
+     "warden"
+    ],
+    "icon": "https://media.valorant-api.com/weaponskins/8cc15c34-4001-e285-6495-7c81dbf049cf/displayicon.png",
+    "attrs": {
+     "weapon": "Warden",
+     "category": "Rifle",
+     "edition": "Premium",
+     "collection": "Prime",
+     "obtained": "Store (VP)",
+     "colors": [
+      "Orange",
+      "Yellow"
+     ],
+     "upgrades": [
+      "Sound effects",
+      "Animation",
+      "Finisher"
+     ]
+    },
+    "score": 14.5
+   },
+   {
     "id": "Frequency Bulldog",
     "aliases": [
      "bulldog",
@@ -8001,6 +8028,33 @@
      "upgrades": []
     },
     "score": 5.75
+   },
+   {
+    "id": "Prime Bulldog",
+    "aliases": [
+     "bulldog",
+     "prime",
+     "prime bulldog",
+     "primebulldog"
+    ],
+    "icon": "https://media.valorant-api.com/weaponskins/7349614c-4ade-7cc4-4eb7-bc826b158372/displayicon.png",
+    "attrs": {
+     "weapon": "Bulldog",
+     "category": "Rifle",
+     "edition": "Premium",
+     "collection": "Prime",
+     "obtained": "Store (VP)",
+     "colors": [
+      "Orange",
+      "Yellow"
+     ],
+     "upgrades": [
+      "Sound effects",
+      "Animation",
+      "Finisher"
+     ]
+    },
+    "score": 14.5
    },
    {
     "id": "Black.Market Bulldog",
@@ -15322,7 +15376,7 @@
       "Finisher"
      ]
     },
-    "score": 15.25
+    "score": 16.5
    },
    {
     "id": "Avalanche Classic",
@@ -20353,6 +20407,33 @@
      "upgrades": []
     },
     "score": 4.5
+   },
+   {
+    "id": "Prime Ghost",
+    "aliases": [
+     "ghost",
+     "prime",
+     "prime ghost",
+     "primeghost"
+    ],
+    "icon": "https://media.valorant-api.com/weaponskins/98ab7716-4a8e-6c99-c3de-7987f84f2130/displayicon.png",
+    "attrs": {
+     "weapon": "Ghost",
+     "category": "Sidearm",
+     "edition": "Premium",
+     "collection": "Prime",
+     "obtained": "Store (VP)",
+     "colors": [
+      "Orange",
+      "Yellow"
+     ],
+     "upgrades": [
+      "Sound effects",
+      "Animation",
+      "Finisher"
+     ]
+    },
+    "score": 16.5
    },
    {
     "id": "XERØFANG Ghost",
@@ -25866,7 +25947,7 @@
       "Finisher"
      ]
     },
-    "score": 15.25
+    "score": 16.5
    },
    {
     "id": "Bubble Pop Guardian",
@@ -27007,6 +27088,33 @@
      ]
     },
     "score": 18.25
+   },
+   {
+    "id": "Prime Outlaw",
+    "aliases": [
+     "outlaw",
+     "prime",
+     "prime outlaw",
+     "primeoutlaw"
+    ],
+    "icon": "https://media.valorant-api.com/weaponskins/d7ee9fd0-4beb-9906-1b56-3691bdb6f228/displayicon.png",
+    "attrs": {
+     "weapon": "Outlaw",
+     "category": "Sniper",
+     "edition": "Premium",
+     "collection": "Prime",
+     "obtained": "Store (VP)",
+     "colors": [
+      "Orange",
+      "Yellow"
+     ],
+     "upgrades": [
+      "Sound effects",
+      "Animation",
+      "Finisher"
+     ]
+    },
+    "score": 16.5
    },
    {
     "id": "Prism//Reloaded Outlaw",
@@ -29163,7 +29271,7 @@
       "Finisher"
      ]
     },
-    "score": 17.25
+    "score": 18.5
    },
    {
     "id": "Avalanche Spectre",
@@ -32992,7 +33100,7 @@
       "VFX"
      ]
     },
-    "score": 18.75
+    "score": 20.0
    },
    {
     "id": "Prime//2.0 Karambit",
@@ -33016,6 +33124,30 @@
      ]
     },
     "score": 18.75
+   },
+   {
+    "id": "Prime Kunai",
+    "aliases": [
+     "prime",
+     "prime kunai",
+     "primekunai"
+    ],
+    "icon": "https://media.valorant-api.com/weaponskins/dec5f6a0-434d-44f9-4b32-02a78ed623f3/displayicon.png",
+    "attrs": {
+     "weapon": "Melee",
+     "category": "Melee",
+     "edition": "Exclusive",
+     "collection": "Prime",
+     "obtained": "Store (VP)",
+     "colors": [
+      "Orange",
+      "Yellow"
+     ],
+     "upgrades": [
+      "Animation"
+     ]
+    },
+    "score": 21.5
    },
    {
     "id": "XERØFANG Knife",
@@ -34457,13 +34589,13 @@
     "score": 20.5
    },
    {
-    "id": "Reaver Butterfly Knife",
+    "id": "Reaver Karambit",
     "aliases": [
      "reaver",
-     "reaver butterfly knife",
-     "reaverbutterflyknife"
+     "reaver karambit",
+     "reaverkarambit"
     ],
-    "icon": "https://media.valorant-api.com/weaponskins/81c37ac1-48d4-9747-7fd6-56932358a3fe/displayicon.png",
+    "icon": "https://media.valorant-api.com/weaponskins/b73d7b16-4652-bc5b-5c4c-068aabb19d0a/displayicon.png",
     "attrs": {
      "weapon": "Melee",
      "category": "Melee",
@@ -34482,13 +34614,13 @@
     "score": 22.0
    },
    {
-    "id": "Reaver Karambit",
+    "id": "Reaver Butterfly Knife",
     "aliases": [
      "reaver",
-     "reaver karambit",
-     "reaverkarambit"
+     "reaver butterfly knife",
+     "reaverbutterflyknife"
     ],
-    "icon": "https://media.valorant-api.com/weaponskins/b73d7b16-4652-bc5b-5c4c-068aabb19d0a/displayicon.png",
+    "icon": "https://media.valorant-api.com/weaponskins/81c37ac1-48d4-9747-7fd6-56932358a3fe/displayicon.png",
     "attrs": {
      "weapon": "Melee",
      "category": "Melee",

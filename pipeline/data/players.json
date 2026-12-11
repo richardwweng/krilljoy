@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-11",
  "events": [
   {
    "page": "VCT/2026/Stage 2/Masters",
@@ -7928,7 +7928,6 @@
    "events": [
     "VCT/2026/EMEA_League/Kickoff",
     "VCT/2026/EMEA_League/Stage_1",
-    "VCT/2026/EMEA_League/Stage_2",
     "VCT/2026/Stage 1/Masters"
    ],
    "wins": [],
@@ -7938,14 +7937,13 @@
     "teamliquid": [
      "VCT/2026/EMEA_League/Kickoff",
      "VCT/2026/EMEA_League/Stage_1",
-     "VCT/2026/EMEA_League/Stage_2",
      "VCT/2026/Stage 1/Masters"
     ]
    },
    "last_year": 2026,
    "starter": true,
    "has_page": true,
-   "earnings": 14286
+   "earnings": 5000
   },
   {
    "page": "Purp0",
@@ -7986,7 +7984,7 @@
    "last_year": 2026,
    "starter": true,
    "has_page": true,
-   "earnings": 14286
+   "earnings": 18000
   },
   {
    "page": "NAts",
@@ -8023,7 +8021,8 @@
     "VALORANT Champions Tour/2021/Stage 3/Masters"
    ],
    "captain": [
-    "VCT/2026/Champions"
+    "VCT/2026/Champions",
+    "VCT/2026/EMEA_League/Stage_2"
    ],
    "mvps": [],
    "teams": {
@@ -8055,7 +8054,7 @@
    "last_year": 2026,
    "starter": true,
    "has_page": true,
-   "earnings": 164286
+   "earnings": 168000
   },
   {
    "page": "MiniBoo",
@@ -8079,7 +8078,6 @@
     "VCT/2025/Stage 2/Masters",
     "VCT/2026/EMEA_League/Kickoff",
     "VCT/2026/EMEA_League/Stage_1",
-    "VCT/2026/EMEA_League/Stage_2",
     "VCT/2026/Stage 1/Masters"
    ],
    "wins": [],
@@ -8089,7 +8087,6 @@
     "teamliquid": [
      "VCT/2026/EMEA_League/Kickoff",
      "VCT/2026/EMEA_League/Stage_1",
-     "VCT/2026/EMEA_League/Stage_2",
      "VCT/2026/Stage 1/Masters"
     ],
     "teamheretics": [
@@ -8108,7 +8105,7 @@
    "last_year": 2026,
    "starter": true,
    "has_page": true,
-   "earnings": 126286
+   "earnings": 117000
   },
   {
    "page": "Kamo",
@@ -8161,7 +8158,7 @@
    "last_year": 2026,
    "starter": true,
    "has_page": true,
-   "earnings": 54286
+   "earnings": 58000
   },
   {
    "page": "Stax",
@@ -8774,7 +8771,9 @@
     "VCT/2023/LOCK_IN_São_Paulo",
     "VCT/2023/Masters"
    ],
-   "captain": [],
+   "captain": [
+    "VCT/2026/EMEA_League/Stage_2"
+   ],
    "mvps": [],
    "teams": {
     "fnatic": [
@@ -10802,7 +10801,7 @@
    "last_year": 2026,
    "starter": true,
    "has_page": true,
-   "earnings": 41286
+   "earnings": 45000
   },
   {
    "page": "Sayf",
@@ -10910,7 +10909,7 @@
    "last_year": 2026,
    "starter": true,
    "has_page": true,
-   "earnings": 73286
+   "earnings": 77000
   },
   {
    "page": "Less",
@@ -19638,6 +19637,7 @@
     "VCT/2026/Champions"
    ],
    "captain": [
+    "VCT/2026/Americas_League/Stage_2",
     "VCT/2026/Champions"
    ],
    "mvps": [
@@ -24070,8 +24070,7 @@
    "events": [
     "VCT/2025/EMEA_League/Stage_2",
     "VCT/2026/EMEA_League/Kickoff",
-    "VCT/2026/EMEA_League/Stage_1",
-    "VCT/2026/EMEA_League/Stage_2"
+    "VCT/2026/EMEA_League/Stage_1"
    ],
    "wins": [],
    "captain": [],
@@ -24082,8 +24081,7 @@
     ],
     "fnatic": [
      "VCT/2026/EMEA_League/Kickoff",
-     "VCT/2026/EMEA_League/Stage_1",
-     "VCT/2026/EMEA_League/Stage_2"
+     "VCT/2026/EMEA_League/Stage_1"
     ]
    },
    "last_year": 2026,

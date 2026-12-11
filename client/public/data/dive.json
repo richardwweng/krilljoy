@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09",
-  "data_generated": "2026-12-09",
-  "game_version": "13.10.00.5893614",
+  "generated": "2026-12-11",
+  "data_generated": "2026-12-11",
+  "game_version": "13.11.00.6022148",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
   "prompts": [
@@ -4849,7 +4849,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.9,
-          "share": 37.45,
+          "share": 37.76,
           "evidence": {
             "tier1_events": 20,
             "international_events": 10,
@@ -4889,7 +4889,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.62,
-          "share": 15.44,
+          "share": 15.56,
           "evidence": {
             "tier1_events": 6,
             "international_events": 5,
@@ -4911,17 +4911,16 @@
           "source": "https://liquipedia.net/valorant/MiniBoo",
           "tier": "plankton",
           "points": 10,
-          "score": 7.0,
-          "share": 10.07,
+          "score": 6.88,
+          "share": 9.37,
           "evidence": {
-            "tier1_events": 14,
+            "tier1_events": 13,
             "international_events": 5,
             "international_wins": [],
             "Team Liquid events": [
               "Masters Santiago 2026",
               "VCT '26 EMEA Kickoff",
-              "VCT '26 EMEA Stage 1",
-              "VCT '26 EMEA Stage 2"
+              "VCT '26 EMEA Stage 1"
             ]
           }
         },
@@ -4935,7 +4934,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.77,
-          "share": 8.56,
+          "share": 8.63,
           "evidence": {
             "tier1_events": 14,
             "international_events": 5,
@@ -4966,7 +4965,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.3,
-          "share": 6.18,
+          "share": 6.23,
           "evidence": {
             "tier1_events": 19,
             "international_events": 9,
@@ -4996,7 +4995,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.93,
-          "share": 4.78,
+          "share": 4.82,
           "evidence": {
             "tier1_events": 10,
             "international_events": 5,
@@ -5021,7 +5020,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.04,
-          "share": 2.59,
+          "share": 2.62,
           "evidence": {
             "tier1_events": 13,
             "international_events": 6,
@@ -5044,7 +5043,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.97,
-          "share": 2.47,
+          "share": 2.49,
           "evidence": {
             "tier1_events": 11,
             "international_events": 3,
@@ -5066,7 +5065,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.93,
-          "share": 2.39,
+          "share": 2.41,
           "evidence": {
             "tier1_events": 15,
             "international_events": 6,
@@ -5094,7 +5093,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.53,
-          "share": 1.81,
+          "share": 1.83,
           "evidence": {
             "tier1_events": 5,
             "international_events": 4,
@@ -5117,7 +5116,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.1,
-          "share": 1.35,
+          "share": 1.36,
           "evidence": {
             "tier1_events": 11,
             "international_events": 7,
@@ -5145,7 +5144,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.08,
-          "share": 1.33,
+          "share": 1.34,
           "evidence": {
             "tier1_events": 8,
             "international_events": 5,
@@ -5170,7 +5169,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.04,
-          "share": 1.3,
+          "share": 1.31,
           "evidence": {
             "tier1_events": 13,
             "international_events": 6,
@@ -5192,17 +5191,16 @@
           "source": "https://liquipedia.net/valorant/Wayne",
           "tier": "rare",
           "points": 60,
-          "score": 3.4,
-          "share": 0.83,
+          "score": 3.33,
+          "share": 0.8,
           "evidence": {
-            "tier1_events": 4,
+            "tier1_events": 3,
             "international_events": 1,
             "international_wins": [],
             "Team Liquid events": [
               "Masters Santiago 2026",
               "VCT '26 EMEA Kickoff",
-              "VCT '26 EMEA Stage 1",
-              "VCT '26 EMEA Stage 2"
+              "VCT '26 EMEA Stage 1"
             ]
           }
         },
@@ -5217,7 +5215,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.2,
-          "share": 0.72,
+          "share": 0.73,
           "evidence": {
             "tier1_events": 1,
             "international_events": 1,
@@ -5307,7 +5305,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.17,
-          "share": 0.35,
+          "share": 0.36,
           "evidence": {
             "tier1_events": 2,
             "international_events": 1,
@@ -20800,7 +20798,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 11.73,
-          "share": 13.75,
+          "share": 13.74,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -20830,8 +20828,8 @@
           "source": "valorant-api.com",
           "tier": "plankton",
           "points": 10,
-          "score": 11.71,
-          "share": 13.59,
+          "score": 11.72,
+          "share": 13.69,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -20862,7 +20860,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.77,
-          "share": 7.08,
+          "share": 7.07,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -20894,7 +20892,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.77,
-          "share": 7.07,
+          "share": 7.06,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -20926,7 +20924,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.76,
-          "share": 7.0,
+          "share": 6.99,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -20957,7 +20955,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.76,
-          "share": 3.5,
+          "share": 3.49,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -20988,7 +20986,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.76,
-          "share": 3.5,
+          "share": 3.49,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -21020,7 +21018,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.76,
-          "share": 3.5,
+          "share": 3.49,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -21051,7 +21049,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.75,
-          "share": 3.49,
+          "share": 3.48,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -21082,7 +21080,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.72,
-          "share": 3.43,
+          "share": 3.42,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -21113,7 +21111,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.72,
-          "share": 3.43,
+          "share": 3.42,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -21262,7 +21260,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.7,
-          "share": 1.69,
+          "share": 1.68,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -30032,7 +30030,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 11.52,
-          "share": 6.64,
+          "share": 6.22,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30060,7 +30058,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 11.52,
-          "share": 6.64,
+          "share": 6.22,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30078,6 +30076,33 @@
           }
         },
         {
+          "id": "Prime Kunai",
+          "aliases": [
+            "prime kunai",
+            "primekunai"
+          ],
+          "icon": "https://media.valorant-api.com/weaponskins/dec5f6a0-434d-44f9-4b32-02a78ed623f3/displayicon.png",
+          "source": "valorant-api.com",
+          "tier": "plankton",
+          "points": 10,
+          "score": 11.52,
+          "share": 6.2,
+          "evidence": {
+            "weapon": "Melee",
+            "category": "Melee",
+            "edition": "Exclusive",
+            "collection": "Prime",
+            "obtained": "Store (VP)",
+            "colors": [
+              "Orange",
+              "Yellow"
+            ],
+            "upgrades": [
+              "Animation"
+            ]
+          }
+        },
+        {
           "id": "Reaver Knife",
           "aliases": [
             "reaver knife",
@@ -30088,7 +30113,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 11.51,
-          "share": 6.57,
+          "share": 6.16,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30104,7 +30129,6 @@
         {
           "id": "Prime Axe",
           "aliases": [
-            "prime",
             "prime axe",
             "primeaxe"
           ],
@@ -30112,8 +30136,8 @@
           "source": "valorant-api.com",
           "tier": "plankton",
           "points": 10,
-          "score": 11.49,
-          "share": 6.49,
+          "score": 11.5,
+          "share": 6.14,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30137,7 +30161,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.52,
-          "share": 3.32,
+          "share": 3.11,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30165,7 +30189,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.52,
-          "share": 3.32,
+          "share": 3.11,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30191,7 +30215,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.52,
-          "share": 3.32,
+          "share": 3.11,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30219,7 +30243,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.5,
-          "share": 3.27,
+          "share": 3.07,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30243,7 +30267,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.5,
-          "share": 3.27,
+          "share": 3.07,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30268,7 +30292,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.49,
-          "share": 3.24,
+          "share": 3.04,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30292,7 +30316,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.52,
-          "share": 1.65,
+          "share": 1.55,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30321,7 +30345,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.52,
-          "share": 1.65,
+          "share": 1.55,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30349,7 +30373,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.52,
-          "share": 1.65,
+          "share": 1.55,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30377,7 +30401,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.52,
-          "share": 1.65,
+          "share": 1.55,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30405,7 +30429,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.52,
-          "share": 1.65,
+          "share": 1.55,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30434,7 +30458,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.52,
-          "share": 1.65,
+          "share": 1.55,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30462,7 +30486,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.52,
-          "share": 1.65,
+          "share": 1.55,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30490,7 +30514,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.52,
-          "share": 1.65,
+          "share": 1.55,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30514,7 +30538,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.51,
-          "share": 1.65,
+          "share": 1.54,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30542,7 +30566,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.5,
-          "share": 1.64,
+          "share": 1.53,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30566,7 +30590,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.5,
-          "share": 1.64,
+          "share": 1.53,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30590,7 +30614,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.5,
-          "share": 1.63,
+          "share": 1.53,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30616,7 +30640,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.49,
-          "share": 1.63,
+          "share": 1.52,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30641,7 +30665,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 0.83,
+          "share": 0.78,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30669,7 +30693,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 0.83,
+          "share": 0.78,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30697,7 +30721,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 0.83,
+          "share": 0.78,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30726,7 +30750,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 0.83,
+          "share": 0.78,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30754,7 +30778,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 0.83,
+          "share": 0.78,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30784,7 +30808,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 0.83,
+          "share": 0.78,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30817,7 +30841,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.51,
-          "share": 0.83,
+          "share": 0.77,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30852,7 +30876,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.5,
-          "share": 0.82,
+          "share": 0.77,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30877,7 +30901,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.5,
-          "share": 0.82,
+          "share": 0.77,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30906,7 +30930,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.5,
-          "share": 0.82,
+          "share": 0.77,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30932,7 +30956,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.49,
-          "share": 0.81,
+          "share": 0.76,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30959,7 +30983,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.49,
-          "share": 0.81,
+          "share": 0.76,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -30985,7 +31009,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.49,
-          "share": 0.81,
+          "share": 0.76,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31011,7 +31035,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.79,
-          "share": 0.5,
+          "share": 0.47,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31037,7 +31061,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.51,
-          "share": 0.41,
+          "share": 0.39,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31066,7 +31090,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.51,
-          "share": 0.41,
+          "share": 0.39,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31094,7 +31118,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.51,
-          "share": 0.41,
+          "share": 0.39,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31122,7 +31146,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.51,
-          "share": 0.41,
+          "share": 0.39,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31150,7 +31174,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.5,
-          "share": 0.41,
+          "share": 0.38,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31177,7 +31201,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.5,
-          "share": 0.41,
+          "share": 0.38,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31206,7 +31230,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.5,
-          "share": 0.41,
+          "share": 0.38,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31236,7 +31260,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.5,
-          "share": 0.41,
+          "share": 0.38,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31265,7 +31289,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.5,
-          "share": 0.41,
+          "share": 0.38,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31293,7 +31317,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.5,
-          "share": 0.41,
+          "share": 0.38,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31319,7 +31343,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.5,
-          "share": 0.41,
+          "share": 0.38,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31346,7 +31370,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.49,
-          "share": 0.41,
+          "share": 0.38,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31371,7 +31395,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.49,
-          "share": 0.41,
+          "share": 0.38,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31397,7 +31421,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.29,
-          "share": 0.35,
+          "share": 0.33,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31424,7 +31448,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.99,
-          "share": 0.29,
+          "share": 0.27,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31450,7 +31474,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.8,
-          "share": 0.25,
+          "share": 0.24,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31478,7 +31502,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.8,
-          "share": 0.25,
+          "share": 0.24,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31506,7 +31530,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.51,
-          "share": 0.21,
+          "share": 0.19,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31534,7 +31558,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.51,
-          "share": 0.21,
+          "share": 0.19,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31563,7 +31587,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.5,
-          "share": 0.2,
+          "share": 0.19,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31592,7 +31616,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.5,
-          "share": 0.2,
+          "share": 0.19,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31622,7 +31646,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.5,
-          "share": 0.2,
+          "share": 0.19,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31649,7 +31673,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.49,
-          "share": 0.2,
+          "share": 0.19,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31675,7 +31699,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.49,
-          "share": 0.2,
+          "share": 0.19,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31700,7 +31724,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.49,
-          "share": 0.2,
+          "share": 0.19,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31725,7 +31749,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.49,
-          "share": 0.2,
+          "share": 0.19,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31750,7 +31774,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.48,
-          "share": 0.2,
+          "share": 0.19,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31774,7 +31798,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.48,
-          "share": 0.2,
+          "share": 0.19,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -31798,7 +31822,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.01,
-          "share": 0.15,
+          "share": 0.14,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32320,7 +32344,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32349,7 +32373,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32376,7 +32400,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32404,7 +32428,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32431,7 +32455,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32457,7 +32481,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32487,7 +32511,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32510,7 +32534,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32537,7 +32561,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32564,7 +32588,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32597,7 +32621,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32624,7 +32648,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32651,7 +32675,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32678,7 +32702,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32705,7 +32729,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32729,7 +32753,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32754,7 +32778,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32781,7 +32805,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32807,7 +32831,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32833,7 +32857,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32858,7 +32882,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.99,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32884,7 +32908,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32909,7 +32933,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32935,7 +32959,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32962,7 +32986,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -32988,7 +33012,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33009,7 +33033,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33032,7 +33056,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33055,7 +33079,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33078,7 +33102,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33103,7 +33127,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33126,7 +33150,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33149,7 +33173,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33172,7 +33196,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33197,7 +33221,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33221,7 +33245,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33244,7 +33268,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33267,7 +33291,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33290,7 +33314,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33313,7 +33337,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33336,7 +33360,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.98,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33359,7 +33383,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.97,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33382,7 +33406,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.97,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33403,7 +33427,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.97,
-          "share": 0.14,
+          "share": 0.13,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33428,7 +33452,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.8,
-          "share": 0.13,
+          "share": 0.12,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33880,7 +33904,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 5.48,
-          "share": 0.1,
+          "share": 0.09,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33903,7 +33927,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 5.48,
-          "share": 0.1,
+          "share": 0.09,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33925,7 +33949,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 5.48,
-          "share": 0.1,
+          "share": 0.09,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33948,7 +33972,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 5.48,
-          "share": 0.1,
+          "share": 0.09,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33971,7 +33995,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 5.48,
-          "share": 0.1,
+          "share": 0.09,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -33994,7 +34018,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 5.48,
-          "share": 0.1,
+          "share": 0.09,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -34017,7 +34041,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 5.48,
-          "share": 0.1,
+          "share": 0.09,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -34041,7 +34065,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 5.31,
-          "share": 0.09,
+          "share": 0.08,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -34419,7 +34443,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.49,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -34446,7 +34470,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.49,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -34473,7 +34497,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.49,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -34501,7 +34525,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.49,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -34530,7 +34554,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.49,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -34558,7 +34582,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.48,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -34582,7 +34606,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.48,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -34605,7 +34629,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.48,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -34629,7 +34653,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.48,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -34652,7 +34676,7 @@
           "tier": "one_in_a_krillion",
           "points": 100,
           "score": 3.48,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -34682,7 +34706,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.37,
-          "share": 38.32,
+          "share": 27.73,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -34702,6 +34726,36 @@
           }
         },
         {
+          "id": "Prime Ghost",
+          "aliases": [
+            "prime",
+            "prime ghost",
+            "primeghost"
+          ],
+          "icon": "https://media.valorant-api.com/weaponskins/98ab7716-4a8e-6c99-c3de-7987f84f2130/displayicon.png",
+          "source": "valorant-api.com",
+          "tier": "plankton",
+          "points": 10,
+          "score": 10.36,
+          "share": 27.63,
+          "evidence": {
+            "weapon": "Ghost",
+            "category": "Sidearm",
+            "edition": "Premium",
+            "collection": "Prime",
+            "obtained": "Store (VP)",
+            "colors": [
+              "Orange",
+              "Yellow"
+            ],
+            "upgrades": [
+              "Sound effects",
+              "Animation",
+              "Finisher"
+            ]
+          }
+        },
+        {
           "id": "Kuronami Ghost",
           "aliases": [
             "kuronami",
@@ -34713,7 +34767,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.39,
-          "share": 9.75,
+          "share": 7.05,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -34744,7 +34798,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.39,
-          "share": 9.71,
+          "share": 7.03,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -34775,7 +34829,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.37,
-          "share": 4.79,
+          "share": 3.47,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -34806,7 +34860,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.37,
-          "share": 4.77,
+          "share": 3.45,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -34837,7 +34891,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.41,
-          "share": 2.46,
+          "share": 1.78,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -34864,7 +34918,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.4,
-          "share": 2.44,
+          "share": 1.76,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -34895,7 +34949,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.38,
-          "share": 2.42,
+          "share": 1.75,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -34929,7 +34983,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.37,
-          "share": 2.39,
+          "share": 1.73,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -34959,7 +35013,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.34,
-          "share": 2.35,
+          "share": 1.7,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -34988,7 +35042,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 5.41,
-          "share": 1.23,
+          "share": 0.89,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35020,7 +35074,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 5.35,
-          "share": 1.18,
+          "share": 0.86,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35048,7 +35102,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 5.31,
-          "share": 1.15,
+          "share": 0.83,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35071,7 +35125,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 4.88,
-          "share": 0.85,
+          "share": 0.62,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35102,7 +35156,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.88,
-          "share": 0.85,
+          "share": 0.62,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35135,7 +35189,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.35,
-          "share": 0.59,
+          "share": 0.43,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35166,7 +35220,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.32,
-          "share": 0.58,
+          "share": 0.42,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35194,7 +35248,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.31,
-          "share": 0.57,
+          "share": 0.41,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35217,7 +35271,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.29,
-          "share": 0.57,
+          "share": 0.41,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35240,7 +35294,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.26,
-          "share": 0.55,
+          "share": 0.4,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35263,7 +35317,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.25,
-          "share": 0.55,
+          "share": 0.4,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35286,7 +35340,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.79,
-          "share": 0.4,
+          "share": 0.29,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35313,7 +35367,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.79,
-          "share": 0.4,
+          "share": 0.29,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35341,7 +35395,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.79,
-          "share": 0.4,
+          "share": 0.29,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35367,7 +35421,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.78,
-          "share": 0.4,
+          "share": 0.29,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35393,7 +35447,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.78,
-          "share": 0.4,
+          "share": 0.29,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35416,7 +35470,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.78,
-          "share": 0.4,
+          "share": 0.29,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35440,7 +35494,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.78,
-          "share": 0.4,
+          "share": 0.29,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35464,7 +35518,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.78,
-          "share": 0.4,
+          "share": 0.29,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35487,7 +35541,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.78,
-          "share": 0.4,
+          "share": 0.29,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35511,7 +35565,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.71,
-          "share": 0.38,
+          "share": 0.27,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35545,7 +35599,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.55,
-          "share": 0.34,
+          "share": 0.25,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35568,7 +35622,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.54,
-          "share": 0.34,
+          "share": 0.24,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35588,10 +35642,10 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/b84df096-4096-e9c4-0869-8e83e7fc5476/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "schooler",
-          "points": 30,
+          "tier": "rare",
+          "points": 60,
           "score": 3.33,
-          "share": 0.29,
+          "share": 0.21,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35618,7 +35672,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.29,
-          "share": 0.28,
+          "share": 0.21,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35648,7 +35702,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.28,
-          "share": 0.28,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35671,7 +35725,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.26,
-          "share": 0.28,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35699,7 +35753,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.26,
-          "share": 0.28,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35726,7 +35780,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.26,
-          "share": 0.28,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35750,7 +35804,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.26,
-          "share": 0.28,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35773,7 +35827,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.25,
-          "share": 0.28,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35796,7 +35850,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.25,
-          "share": 0.28,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35819,7 +35873,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.25,
-          "share": 0.28,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35842,7 +35896,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.25,
-          "share": 0.27,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35866,7 +35920,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.25,
-          "share": 0.27,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35889,7 +35943,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.25,
-          "share": 0.27,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35912,7 +35966,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.25,
-          "share": 0.27,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35935,7 +35989,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.25,
-          "share": 0.27,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35958,7 +36012,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.25,
-          "share": 0.27,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -35981,7 +36035,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.25,
-          "share": 0.27,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36004,7 +36058,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.25,
-          "share": 0.27,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36027,7 +36081,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.25,
-          "share": 0.27,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36052,7 +36106,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.25,
-          "share": 0.27,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36075,7 +36129,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.25,
-          "share": 0.27,
+          "share": 0.2,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36098,7 +36152,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.28,
-          "share": 0.14,
+          "share": 0.1,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36121,7 +36175,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.28,
-          "share": 0.14,
+          "share": 0.1,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36147,7 +36201,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.28,
-          "share": 0.14,
+          "share": 0.1,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36170,7 +36224,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.26,
-          "share": 0.14,
+          "share": 0.1,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36199,7 +36253,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.25,
-          "share": 0.14,
+          "share": 0.1,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36222,7 +36276,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.25,
-          "share": 0.14,
+          "share": 0.1,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36245,7 +36299,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.25,
-          "share": 0.14,
+          "share": 0.1,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36269,7 +36323,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.04,
-          "share": 0.12,
+          "share": 0.09,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36293,7 +36347,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 1.74,
-          "share": 0.1,
+          "share": 0.07,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36317,7 +36371,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 1.74,
-          "share": 0.1,
+          "share": 0.07,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36342,7 +36396,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 1.74,
-          "share": 0.1,
+          "share": 0.07,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36366,7 +36420,7 @@
           "tier": "one_in_a_krillion",
           "points": 100,
           "score": 1.74,
-          "share": 0.1,
+          "share": 0.07,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -36396,7 +36450,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.49,
-          "share": 20.1,
+          "share": 20.07,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -36426,8 +36480,8 @@
           "source": "valorant-api.com",
           "tier": "plankton",
           "points": 10,
-          "score": 10.47,
-          "share": 19.86,
+          "score": 10.49,
+          "share": 20.0,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -36459,7 +36513,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.53,
-          "share": 10.33,
+          "share": 10.32,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -36491,7 +36545,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 5.11,
+          "share": 5.1,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -36523,7 +36577,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 5.11,
+          "share": 5.1,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -36554,7 +36608,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.51,
-          "share": 5.1,
+          "share": 5.09,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -36585,7 +36639,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.49,
-          "share": 5.01,
+          "share": 5.0,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -36619,7 +36673,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.54,
-          "share": 2.61,
+          "share": 2.6,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -36654,7 +36708,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.51,
-          "share": 2.56,
+          "share": 2.55,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -36718,7 +36772,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.46,
-          "share": 2.47,
+          "share": 2.46,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -52156,7 +52210,7 @@
           "score": 6.8,
           "share": 0.9,
           "evidence": {
-            "tier1_events": 14,
+            "tier1_events": 13,
             "international_events": 5,
             "international_wins": [],
             "matching events": [
@@ -53737,7 +53791,7 @@
           "score": 6.8,
           "share": 1.64,
           "evidence": {
-            "tier1_events": 14,
+            "tier1_events": 13,
             "international_events": 5,
             "international_wins": [],
             "matching events": [
@@ -54684,7 +54738,7 @@
           "score": 6.8,
           "share": 1.43,
           "evidence": {
-            "tier1_events": 14,
+            "tier1_events": 13,
             "international_events": 5,
             "international_wins": [],
             "matching events": [
@@ -64188,7 +64242,7 @@
               "1,000+ credits",
               "2,000+ credits"
             ],
-            "wall_penetration": "Medium"
+            "wall_penetration": "High"
           }
         },
         {
@@ -64748,8 +64802,8 @@
           "source": "valorant-api.com",
           "tier": "plankton",
           "points": 10,
-          "score": 10.35,
-          "share": 19.39,
+          "score": 10.36,
+          "share": 19.53,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -64781,7 +64835,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.41,
-          "share": 10.09,
+          "share": 10.07,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -64813,7 +64867,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.39,
-          "share": 9.99,
+          "share": 9.97,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -64875,7 +64929,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.34,
-          "share": 2.41,
+          "share": 2.4,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -64903,7 +64957,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.34,
-          "share": 1.21,
+          "share": 1.2,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -64930,7 +64984,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.15,
-          "share": 1.06,
+          "share": 1.05,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -64957,7 +65011,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.15,
-          "share": 1.06,
+          "share": 1.05,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -64984,7 +65038,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.15,
-          "share": 1.06,
+          "share": 1.05,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -65065,7 +65119,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 5.28,
-          "share": 0.58,
+          "share": 0.57,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -69975,7 +70029,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.17,
-          "share": 22.56,
+          "share": 22.51,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -70005,8 +70059,8 @@
           "source": "valorant-api.com",
           "tier": "plankton",
           "points": 10,
-          "score": 10.15,
-          "share": 22.28,
+          "score": 10.16,
+          "share": 22.43,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -70038,7 +70092,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.21,
-          "share": 11.6,
+          "share": 11.57,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -70070,7 +70124,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.2,
-          "share": 5.74,
+          "share": 5.73,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -70101,7 +70155,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.2,
-          "share": 5.74,
+          "share": 5.73,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -70132,7 +70186,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.16,
-          "share": 5.62,
+          "share": 5.61,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -70189,7 +70243,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.17,
-          "share": 2.82,
+          "share": 2.81,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -70220,7 +70274,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.17,
-          "share": 2.81,
+          "share": 2.8,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -70343,7 +70397,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.14,
-          "share": 1.39,
+          "share": 1.38,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -72965,6 +73019,36 @@
       "pool": "skins",
       "answers": [
         {
+          "id": "Prime Bulldog",
+          "aliases": [
+            "prime",
+            "prime bulldog",
+            "primebulldog"
+          ],
+          "icon": "https://media.valorant-api.com/weaponskins/7349614c-4ade-7cc4-4eb7-bc826b158372/displayicon.png",
+          "source": "valorant-api.com",
+          "tier": "plankton",
+          "points": 10,
+          "score": 10.14,
+          "share": 31.51,
+          "evidence": {
+            "weapon": "Bulldog",
+            "category": "Rifle",
+            "edition": "Premium",
+            "collection": "Prime",
+            "obtained": "Store (VP)",
+            "colors": [
+              "Orange",
+              "Yellow"
+            ],
+            "upgrades": [
+              "Sound effects",
+              "Animation",
+              "Finisher"
+            ]
+          }
+        },
+        {
           "id": "Glitchpop Bulldog",
           "aliases": [
             "glitchpop",
@@ -72976,7 +73060,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.18,
-          "share": 23.49,
+          "share": 16.09,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73006,7 +73090,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.18,
-          "share": 11.75,
+          "share": 8.04,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73038,7 +73122,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.18,
-          "share": 11.75,
+          "share": 8.04,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73069,7 +73153,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.14,
-          "share": 11.5,
+          "share": 7.88,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73099,7 +73183,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.2,
-          "share": 5.99,
+          "share": 4.1,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73133,7 +73217,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.16,
-          "share": 5.82,
+          "share": 3.99,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73165,7 +73249,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.19,
-          "share": 2.96,
+          "share": 2.03,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73192,7 +73276,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 6.12,
-          "share": 2.84,
+          "share": 1.94,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73220,7 +73304,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 5.19,
-          "share": 1.49,
+          "share": 1.02,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73253,7 +73337,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 5.1,
-          "share": 1.39,
+          "share": 0.95,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73276,7 +73360,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 4.66,
-          "share": 1.03,
+          "share": 0.7,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73307,7 +73391,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 4.36,
-          "share": 0.84,
+          "share": 0.57,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73327,10 +73411,10 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/a12db8be-4f3f-b7b6-5f70-92add35b956e/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "plankton",
-          "points": 10,
+          "tier": "schooler",
+          "points": 30,
           "score": 4.12,
-          "share": 0.71,
+          "share": 0.48,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73360,7 +73444,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.11,
-          "share": 0.7,
+          "share": 0.48,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73386,7 +73470,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.07,
-          "share": 0.68,
+          "share": 0.47,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73413,7 +73497,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.07,
-          "share": 0.68,
+          "share": 0.47,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73436,7 +73520,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.07,
-          "share": 0.68,
+          "share": 0.47,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73460,7 +73544,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.07,
-          "share": 0.68,
+          "share": 0.47,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73484,7 +73568,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 4.03,
-          "share": 0.66,
+          "share": 0.45,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73507,7 +73591,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.57,
-          "share": 0.48,
+          "share": 0.33,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73534,7 +73618,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.57,
-          "share": 0.48,
+          "share": 0.33,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73562,7 +73646,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.57,
-          "share": 0.48,
+          "share": 0.33,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73585,7 +73669,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.56,
-          "share": 0.48,
+          "share": 0.33,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73608,7 +73692,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.56,
-          "share": 0.48,
+          "share": 0.33,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73631,7 +73715,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.56,
-          "share": 0.48,
+          "share": 0.33,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73654,7 +73738,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.56,
-          "share": 0.48,
+          "share": 0.33,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73677,7 +73761,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.56,
-          "share": 0.48,
+          "share": 0.33,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73702,7 +73786,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.56,
-          "share": 0.48,
+          "share": 0.33,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73726,7 +73810,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.56,
-          "share": 0.48,
+          "share": 0.33,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73749,7 +73833,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.39,
-          "share": 0.43,
+          "share": 0.29,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73772,7 +73856,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.36,
-          "share": 0.42,
+          "share": 0.29,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73795,7 +73879,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.32,
-          "share": 0.41,
+          "share": 0.28,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73818,7 +73902,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.06,
-          "share": 0.34,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73841,7 +73925,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.06,
-          "share": 0.34,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73864,7 +73948,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.04,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73897,7 +73981,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.04,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73924,7 +74008,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.04,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73947,7 +74031,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.04,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -73974,7 +74058,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.04,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74001,7 +74085,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.03,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74024,7 +74108,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.03,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74047,7 +74131,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.03,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74070,7 +74154,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.03,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74093,7 +74177,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.02,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74117,7 +74201,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.02,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74140,7 +74224,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.02,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74163,7 +74247,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.02,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74186,7 +74270,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.02,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74210,7 +74294,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.02,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74233,7 +74317,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.02,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74256,7 +74340,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.02,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74280,7 +74364,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.02,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74303,7 +74387,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.02,
-          "share": 0.33,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74326,7 +74410,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.07,
-          "share": 0.17,
+          "share": 0.12,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74354,7 +74438,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.07,
-          "share": 0.17,
+          "share": 0.12,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74380,7 +74464,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.04,
-          "share": 0.17,
+          "share": 0.11,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74407,7 +74491,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.02,
-          "share": 0.17,
+          "share": 0.11,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74430,7 +74514,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.02,
-          "share": 0.17,
+          "share": 0.11,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74453,7 +74537,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.02,
-          "share": 0.17,
+          "share": 0.11,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74476,7 +74560,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.02,
-          "share": 0.17,
+          "share": 0.11,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -74499,7 +74583,7 @@
           "tier": "one_in_a_krillion",
           "points": 100,
           "score": 2.02,
-          "share": 0.17,
+          "share": 0.11,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -76974,7 +77058,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 11.52,
-          "share": 3.33,
+          "share": 3.23,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77002,7 +77086,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 11.52,
-          "share": 3.33,
+          "share": 3.23,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77020,6 +77104,33 @@
           }
         },
         {
+          "id": "Prime Kunai",
+          "aliases": [
+            "prime kunai",
+            "primekunai"
+          ],
+          "icon": "https://media.valorant-api.com/weaponskins/dec5f6a0-434d-44f9-4b32-02a78ed623f3/displayicon.png",
+          "source": "valorant-api.com",
+          "tier": "plankton",
+          "points": 10,
+          "score": 11.52,
+          "share": 3.22,
+          "evidence": {
+            "weapon": "Melee",
+            "category": "Melee",
+            "edition": "Exclusive",
+            "collection": "Prime",
+            "obtained": "Store (VP)",
+            "colors": [
+              "Orange",
+              "Yellow"
+            ],
+            "upgrades": [
+              "Animation"
+            ]
+          }
+        },
+        {
           "id": "Reaver Knife",
           "aliases": [
             "reaver knife",
@@ -77030,7 +77141,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 11.51,
-          "share": 3.3,
+          "share": 3.19,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77046,7 +77157,6 @@
         {
           "id": "Prime Axe",
           "aliases": [
-            "prime",
             "prime axe",
             "primeaxe"
           ],
@@ -77054,8 +77164,8 @@
           "source": "valorant-api.com",
           "tier": "plankton",
           "points": 10,
-          "score": 11.49,
-          "share": 3.26,
+          "score": 11.5,
+          "share": 3.18,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77079,7 +77189,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.77,
-          "share": 1.98,
+          "share": 1.92,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -77110,7 +77220,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.76,
-          "share": 1.96,
+          "share": 1.9,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -77140,7 +77250,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.57,
-          "share": 1.73,
+          "share": 1.67,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -77171,7 +77281,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.56,
-          "share": 1.71,
+          "share": 1.65,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -77201,7 +77311,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.52,
-          "share": 1.67,
+          "share": 1.61,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77229,7 +77339,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.52,
-          "share": 1.67,
+          "share": 1.61,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77255,7 +77365,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.52,
-          "share": 1.67,
+          "share": 1.61,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77283,7 +77393,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.5,
-          "share": 1.64,
+          "share": 1.59,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77307,7 +77417,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.5,
-          "share": 1.64,
+          "share": 1.59,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77332,7 +77442,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.49,
-          "share": 1.63,
+          "share": 1.58,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77356,7 +77466,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.05,
-          "share": 1.2,
+          "share": 1.16,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -77387,7 +77497,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.04,
-          "share": 1.19,
+          "share": 1.15,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -77417,7 +77527,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.76,
-          "share": 0.98,
+          "share": 0.95,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -77447,7 +77557,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.76,
-          "share": 0.98,
+          "share": 0.95,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -77477,7 +77587,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.76,
-          "share": 0.98,
+          "share": 0.95,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -77507,7 +77617,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.75,
-          "share": 0.98,
+          "share": 0.95,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -77537,7 +77647,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.73,
-          "share": 0.96,
+          "share": 0.93,
           "evidence": {
             "weapon": "Sheriff",
             "category": "Sidearm",
@@ -77568,7 +77678,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.72,
-          "share": 0.96,
+          "share": 0.93,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -77594,7 +77704,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.56,
-          "share": 0.85,
+          "share": 0.83,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -77624,7 +77734,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.56,
-          "share": 0.85,
+          "share": 0.83,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -77654,7 +77764,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.56,
-          "share": 0.85,
+          "share": 0.83,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -77684,7 +77794,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.55,
-          "share": 0.85,
+          "share": 0.82,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -77714,7 +77824,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.53,
-          "share": 0.84,
+          "share": 0.81,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -77745,7 +77855,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.52,
-          "share": 0.83,
+          "share": 0.8,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77774,7 +77884,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.52,
-          "share": 0.83,
+          "share": 0.8,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77802,7 +77912,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.52,
-          "share": 0.83,
+          "share": 0.8,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77830,7 +77940,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.52,
-          "share": 0.83,
+          "share": 0.8,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77858,7 +77968,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.52,
-          "share": 0.83,
+          "share": 0.8,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77887,7 +77997,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.52,
-          "share": 0.83,
+          "share": 0.8,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77915,7 +78025,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.52,
-          "share": 0.83,
+          "share": 0.8,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77943,7 +78053,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.52,
-          "share": 0.83,
+          "share": 0.8,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77967,7 +78077,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.51,
-          "share": 0.83,
+          "share": 0.8,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -77995,7 +78105,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.5,
-          "share": 0.82,
+          "share": 0.8,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -78019,7 +78129,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.5,
-          "share": 0.82,
+          "share": 0.8,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -78043,7 +78153,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.5,
-          "share": 0.82,
+          "share": 0.79,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -78067,7 +78177,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.49,
-          "share": 0.82,
+          "share": 0.79,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -78092,7 +78202,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.41,
-          "share": 0.77,
+          "share": 0.75,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -78123,7 +78233,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.39,
-          "share": 0.76,
+          "share": 0.74,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -78153,7 +78263,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.21,
-          "share": 0.67,
+          "share": 0.65,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -78184,7 +78294,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.2,
-          "share": 0.67,
+          "share": 0.64,
           "evidence": {
             "weapon": "Judge",
             "category": "Shotgun",
@@ -78213,7 +78323,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.2,
-          "share": 0.67,
+          "share": 0.64,
           "evidence": {
             "weapon": "Odin",
             "category": "Machine gun",
@@ -78242,7 +78352,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.19,
-          "share": 0.66,
+          "share": 0.64,
           "evidence": {
             "weapon": "Frenzy",
             "category": "Sidearm",
@@ -78273,7 +78383,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.19,
-          "share": 0.66,
+          "share": 0.64,
           "evidence": {
             "weapon": "Stinger",
             "category": "SMG",
@@ -78304,7 +78414,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.18,
-          "share": 0.66,
+          "share": 0.64,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -78333,7 +78443,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.18,
-          "share": 0.66,
+          "share": 0.64,
           "evidence": {
             "weapon": "Frenzy",
             "category": "Sidearm",
@@ -78362,7 +78472,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.04,
-          "share": 0.6,
+          "share": 0.58,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -78392,7 +78502,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.04,
-          "share": 0.6,
+          "share": 0.58,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -78422,7 +78532,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.04,
-          "share": 0.6,
+          "share": 0.58,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -78452,7 +78562,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.76,
-          "share": 0.49,
+          "share": 0.47,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -78484,7 +78594,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.72,
-          "share": 0.48,
+          "share": 0.46,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -78510,7 +78620,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.71,
-          "share": 0.48,
+          "share": 0.46,
           "evidence": {
             "weapon": "Sheriff",
             "category": "Sidearm",
@@ -78540,7 +78650,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.71,
-          "share": 0.48,
+          "share": 0.46,
           "evidence": {
             "weapon": "Sheriff",
             "category": "Sidearm",
@@ -78570,7 +78680,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.71,
-          "share": 0.48,
+          "share": 0.46,
           "evidence": {
             "weapon": "Sheriff",
             "category": "Sidearm",
@@ -78600,7 +78710,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.71,
-          "share": 0.48,
+          "share": 0.46,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -78631,7 +78741,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.71,
-          "share": 0.48,
+          "share": 0.46,
           "evidence": {
             "weapon": "Sheriff",
             "category": "Sidearm",
@@ -78661,7 +78771,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.56,
-          "share": 0.43,
+          "share": 0.41,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -78693,7 +78803,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.54,
-          "share": 0.42,
+          "share": 0.41,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -78723,7 +78833,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 0.42,
+          "share": 0.4,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -78749,7 +78859,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 0.42,
+          "share": 0.4,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -78777,7 +78887,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 0.42,
+          "share": 0.4,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -78805,7 +78915,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 0.42,
+          "share": 0.4,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -78834,7 +78944,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 0.42,
+          "share": 0.4,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -78862,7 +78972,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 0.42,
+          "share": 0.4,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -78892,7 +79002,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 0.42,
+          "share": 0.4,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -78922,7 +79032,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 0.42,
+          "share": 0.4,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -78952,7 +79062,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.52,
-          "share": 0.42,
+          "share": 0.4,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -78985,7 +79095,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.51,
-          "share": 0.41,
+          "share": 0.4,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -79016,7 +79126,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.51,
-          "share": 0.41,
+          "share": 0.4,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -79050,7 +79160,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.5,
-          "share": 0.41,
+          "share": 0.4,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -79074,7 +79184,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.5,
-          "share": 0.41,
+          "share": 0.4,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -79103,7 +79213,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.5,
-          "share": 0.41,
+          "share": 0.4,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -79127,7 +79237,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.49,
-          "share": 0.41,
+          "share": 0.39,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -79152,7 +79262,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.49,
-          "share": 0.41,
+          "share": 0.39,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -79178,7 +79288,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.49,
-          "share": 0.41,
+          "share": 0.39,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -79202,7 +79312,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.39,
-          "share": 0.38,
+          "share": 0.37,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -79232,7 +79342,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.39,
-          "share": 0.38,
+          "share": 0.37,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -79262,7 +79372,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.2,
-          "share": 0.33,
+          "share": 0.32,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -79292,7 +79402,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.2,
-          "share": 0.33,
+          "share": 0.32,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -79322,7 +79432,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.2,
-          "share": 0.33,
+          "share": 0.32,
           "evidence": {
             "weapon": "Marshal",
             "category": "Sniper",
@@ -79352,7 +79462,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.18,
-          "share": 0.33,
+          "share": 0.32,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -79382,7 +79492,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.18,
-          "share": 0.33,
+          "share": 0.32,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -79412,7 +79522,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.18,
-          "share": 0.33,
+          "share": 0.32,
           "evidence": {
             "weapon": "Stinger",
             "category": "SMG",
@@ -79442,7 +79552,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.04,
-          "share": 0.3,
+          "share": 0.29,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -79474,7 +79584,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.82,
-          "share": 0.26,
+          "share": 0.25,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -79500,7 +79610,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.79,
-          "share": 0.25,
+          "share": 0.24,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -79525,7 +79635,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.75,
-          "share": 0.25,
+          "share": 0.24,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -79585,7 +79695,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.71,
-          "share": 0.24,
+          "share": 0.23,
           "evidence": {
             "weapon": "Sheriff",
             "category": "Sidearm",
@@ -79617,7 +79727,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.7,
-          "share": 0.24,
+          "share": 0.23,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -79647,7 +79757,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.67,
-          "share": 0.23,
+          "share": 0.22,
           "evidence": {
             "weapon": "Shorty",
             "category": "Sidearm",
@@ -79677,7 +79787,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.67,
-          "share": 0.23,
+          "share": 0.22,
           "evidence": {
             "weapon": "Shorty",
             "category": "Sidearm",
@@ -79707,7 +79817,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.67,
-          "share": 0.23,
+          "share": 0.22,
           "evidence": {
             "weapon": "Ares",
             "category": "Machine gun",
@@ -79737,7 +79847,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.66,
-          "share": 0.23,
+          "share": 0.22,
           "evidence": {
             "weapon": "Sheriff",
             "category": "Sidearm",
@@ -79791,7 +79901,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.54,
-          "share": 0.21,
+          "share": 0.2,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -79821,7 +79931,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.54,
-          "share": 0.21,
+          "share": 0.2,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -79851,7 +79961,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.54,
-          "share": 0.21,
+          "share": 0.2,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -79881,7 +79991,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.52,
-          "share": 0.21,
+          "share": 0.2,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -79905,10 +80015,10 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/4fc1bb49-4847-7262-8cfe-fcaf0f62f0d1/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "plankton",
-          "points": 10,
+          "tier": "schooler",
+          "points": 30,
           "score": 7.51,
-          "share": 0.21,
+          "share": 0.2,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -79934,10 +80044,10 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/f91a1dd8-4f5f-bce4-f01d-4da95322c485/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "plankton",
-          "points": 10,
+          "tier": "schooler",
+          "points": 30,
           "score": 7.51,
-          "share": 0.21,
+          "share": 0.2,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -79962,10 +80072,10 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/a0d4ac37-416b-ae62-aa36-48803714e25f/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "plankton",
-          "points": 10,
+          "tier": "schooler",
+          "points": 30,
           "score": 7.51,
-          "share": 0.21,
+          "share": 0.2,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -79990,10 +80100,10 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/516e0013-480b-6c1f-b05a-b6b616bffbfc/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "plankton",
-          "points": 10,
+          "tier": "schooler",
+          "points": 30,
           "score": 7.51,
-          "share": 0.21,
+          "share": 0.2,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -80018,10 +80128,10 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/7c232164-4b8c-7a8f-7ae5-42987cbfb14f/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "plankton",
-          "points": 10,
+          "tier": "schooler",
+          "points": 30,
           "score": 7.51,
-          "share": 0.21,
+          "share": 0.2,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -80053,7 +80163,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.5,
-          "share": 0.21,
+          "share": 0.2,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -80079,7 +80189,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.5,
-          "share": 0.21,
+          "share": 0.2,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -80107,7 +80217,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.5,
-          "share": 0.21,
+          "share": 0.2,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -80137,7 +80247,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.5,
-          "share": 0.21,
+          "share": 0.2,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -80165,7 +80275,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.5,
-          "share": 0.21,
+          "share": 0.2,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -80193,7 +80303,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.5,
-          "share": 0.21,
+          "share": 0.2,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -80219,7 +80329,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.5,
-          "share": 0.21,
+          "share": 0.2,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -80295,7 +80405,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.38,
-          "share": 0.19,
+          "share": 0.18,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -80325,7 +80435,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.29,
-          "share": 0.18,
+          "share": 0.17,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -80350,7 +80460,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.2,
-          "share": 0.17,
+          "share": 0.16,
           "evidence": {
             "weapon": "Odin",
             "category": "Machine gun",
@@ -80442,7 +80552,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.04,
-          "share": 0.15,
+          "share": 0.14,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -80472,7 +80582,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.04,
-          "share": 0.15,
+          "share": 0.14,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -80501,7 +80611,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.04,
-          "share": 0.15,
+          "share": 0.14,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -80531,7 +80641,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.02,
-          "share": 0.15,
+          "share": 0.14,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -80611,7 +80721,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.8,
-          "share": 0.13,
+          "share": 0.12,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -80638,7 +80748,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.8,
-          "share": 0.13,
+          "share": 0.12,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -80756,7 +80866,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.7,
-          "share": 0.12,
+          "share": 0.11,
           "evidence": {
             "weapon": "Sheriff",
             "category": "Sidearm",
@@ -80786,7 +80896,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.67,
-          "share": 0.12,
+          "share": 0.11,
           "evidence": {
             "weapon": "Ares",
             "category": "Machine gun",
@@ -80818,7 +80928,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.67,
-          "share": 0.12,
+          "share": 0.11,
           "evidence": {
             "weapon": "Shorty",
             "category": "Sidearm",
@@ -80850,7 +80960,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.55,
-          "share": 0.11,
+          "share": 0.1,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -80880,7 +80990,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.54,
-          "share": 0.11,
+          "share": 0.1,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -81258,7 +81368,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.4,
-          "share": 0.1,
+          "share": 0.09,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -81318,7 +81428,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.24,
-          "share": 0.09,
+          "share": 0.08,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -81348,7 +81458,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.24,
-          "share": 0.09,
+          "share": 0.08,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -81378,7 +81488,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.24,
-          "share": 0.09,
+          "share": 0.08,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -81409,7 +81519,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.24,
-          "share": 0.09,
+          "share": 0.08,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -81438,7 +81548,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.24,
-          "share": 0.09,
+          "share": 0.08,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -81468,7 +81578,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.24,
-          "share": 0.09,
+          "share": 0.08,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -81498,7 +81608,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.24,
-          "share": 0.09,
+          "share": 0.08,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -85383,7 +85493,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.96,
-          "share": 0.04,
+          "share": 0.03,
           "evidence": {
             "weapon": "Bucky",
             "category": "Shotgun",
@@ -85413,7 +85523,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.96,
-          "share": 0.04,
+          "share": 0.03,
           "evidence": {
             "weapon": "Shorty",
             "category": "Sidearm",
@@ -86174,7 +86284,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.5,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -86201,7 +86311,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.49,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -86228,7 +86338,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.49,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -86252,7 +86362,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.48,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -86277,7 +86387,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.48,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -86300,7 +86410,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.48,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -86323,7 +86433,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.48,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -86346,7 +86456,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.48,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -86370,7 +86480,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.48,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -86396,7 +86506,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.48,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Melee",
             "category": "Melee",
@@ -87478,8 +87588,8 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/ae4916e1-48ac-4d6c-aba3-96844a518d8f/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "rare",
-          "points": 60,
+          "tier": "deep_cut",
+          "points": 85,
           "score": 4.15,
           "share": 0.02,
           "evidence": {
@@ -90115,7 +90225,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 11.73,
-          "share": 8.6,
+          "share": 7.82,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -90144,8 +90254,8 @@
           "source": "valorant-api.com",
           "tier": "plankton",
           "points": 10,
-          "score": 11.71,
-          "share": 8.5,
+          "score": 11.72,
+          "share": 7.79,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -90175,7 +90285,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 11.53,
-          "share": 7.49,
+          "share": 6.8,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -90205,7 +90315,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 11.01,
-          "share": 5.22,
+          "share": 4.74,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -90235,7 +90345,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.69,
-          "share": 4.18,
+          "share": 3.8,
           "evidence": {
             "weapon": "Sheriff",
             "category": "Sidearm",
@@ -90265,7 +90375,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.49,
-          "share": 3.64,
+          "share": 3.31,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -90294,8 +90404,8 @@
           "source": "valorant-api.com",
           "tier": "plankton",
           "points": 10,
-          "score": 10.47,
-          "share": 3.6,
+          "score": 10.49,
+          "share": 3.3,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -90325,7 +90435,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.37,
-          "share": 3.35,
+          "share": 3.04,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -90354,8 +90464,8 @@
           "source": "valorant-api.com",
           "tier": "plankton",
           "points": 10,
-          "score": 10.35,
-          "share": 3.31,
+          "score": 10.36,
+          "share": 3.03,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -90375,6 +90485,35 @@
           }
         },
         {
+          "id": "Prime Ghost",
+          "aliases": [
+            "prime ghost",
+            "primeghost"
+          ],
+          "icon": "https://media.valorant-api.com/weaponskins/98ab7716-4a8e-6c99-c3de-7987f84f2130/displayicon.png",
+          "source": "valorant-api.com",
+          "tier": "plankton",
+          "points": 10,
+          "score": 10.36,
+          "share": 3.03,
+          "evidence": {
+            "weapon": "Ghost",
+            "category": "Sidearm",
+            "edition": "Premium",
+            "collection": "Prime",
+            "obtained": "Store (VP)",
+            "colors": [
+              "Orange",
+              "Yellow"
+            ],
+            "upgrades": [
+              "Sound effects",
+              "Animation",
+              "Finisher"
+            ]
+          }
+        },
+        {
           "id": "Reaver Guardian",
           "aliases": [
             "reaver guardian",
@@ -90385,7 +90524,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.17,
-          "share": 2.92,
+          "share": 2.65,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -90415,7 +90554,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.17,
-          "share": 2.92,
+          "share": 2.65,
           "evidence": {
             "weapon": "Odin",
             "category": "Machine gun",
@@ -90444,8 +90583,8 @@
           "source": "valorant-api.com",
           "tier": "plankton",
           "points": 10,
-          "score": 10.15,
-          "share": 2.88,
+          "score": 10.16,
+          "share": 2.64,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -90465,6 +90604,35 @@
           }
         },
         {
+          "id": "Prime Bulldog",
+          "aliases": [
+            "prime bulldog",
+            "primebulldog"
+          ],
+          "icon": "https://media.valorant-api.com/weaponskins/7349614c-4ade-7cc4-4eb7-bc826b158372/displayicon.png",
+          "source": "valorant-api.com",
+          "tier": "plankton",
+          "points": 10,
+          "score": 10.14,
+          "share": 2.6,
+          "evidence": {
+            "weapon": "Bulldog",
+            "category": "Rifle",
+            "edition": "Premium",
+            "collection": "Prime",
+            "obtained": "Store (VP)",
+            "colors": [
+              "Orange",
+              "Yellow"
+            ],
+            "upgrades": [
+              "Sound effects",
+              "Animation",
+              "Finisher"
+            ]
+          }
+        },
+        {
           "id": "Ion Vandal",
           "aliases": [
             "ion vandal",
@@ -90475,7 +90643,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.72,
-          "share": 2.14,
+          "share": 1.95,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -90505,7 +90673,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.72,
-          "share": 2.14,
+          "share": 1.95,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -90521,6 +90689,35 @@
           }
         },
         {
+          "id": "Prime Outlaw",
+          "aliases": [
+            "prime outlaw",
+            "primeoutlaw"
+          ],
+          "icon": "https://media.valorant-api.com/weaponskins/d7ee9fd0-4beb-9906-1b56-3691bdb6f228/displayicon.png",
+          "source": "valorant-api.com",
+          "tier": "plankton",
+          "points": 10,
+          "score": 9.66,
+          "share": 1.87,
+          "evidence": {
+            "weapon": "Outlaw",
+            "category": "Sniper",
+            "edition": "Premium",
+            "collection": "Prime",
+            "obtained": "Store (VP)",
+            "colors": [
+              "Orange",
+              "Yellow"
+            ],
+            "upgrades": [
+              "Sound effects",
+              "Animation",
+              "Finisher"
+            ]
+          }
+        },
+        {
           "id": "Oni Phantom",
           "aliases": [
             "oni phantom",
@@ -90531,7 +90728,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.53,
-          "share": 1.87,
+          "share": 1.69,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -90556,7 +90753,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.51,
-          "share": 1.85,
+          "share": 1.68,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -90583,7 +90780,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.35,
-          "share": 1.65,
+          "share": 1.5,
           "evidence": {
             "weapon": "Bandit",
             "category": "Sidearm",
@@ -90603,6 +90800,36 @@
           }
         },
         {
+          "id": "Prime Warden",
+          "aliases": [
+            "prime warden",
+            "primewarden",
+            "warden"
+          ],
+          "icon": "https://media.valorant-api.com/weaponskins/8cc15c34-4001-e285-6495-7c81dbf049cf/displayicon.png",
+          "source": "valorant-api.com",
+          "tier": "plankton",
+          "points": 10,
+          "score": 9.34,
+          "share": 1.5,
+          "evidence": {
+            "weapon": "Warden",
+            "category": "Rifle",
+            "edition": "Premium",
+            "collection": "Prime",
+            "obtained": "Store (VP)",
+            "colors": [
+              "Orange",
+              "Yellow"
+            ],
+            "upgrades": [
+              "Sound effects",
+              "Animation",
+              "Finisher"
+            ]
+          }
+        },
+        {
           "id": "Ion Operator",
           "aliases": [
             "ion operator",
@@ -90613,7 +90840,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.99,
-          "share": 1.29,
+          "share": 1.17,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -90639,7 +90866,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.73,
-          "share": 1.08,
+          "share": 0.98,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -90670,7 +90897,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.7,
-          "share": 1.05,
+          "share": 0.96,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -90697,7 +90924,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.67,
-          "share": 1.03,
+          "share": 0.94,
           "evidence": {
             "weapon": "Sheriff",
             "category": "Sidearm",
@@ -90723,7 +90950,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.53,
-          "share": 0.94,
+          "share": 0.85,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -90754,7 +90981,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.53,
-          "share": 0.93,
+          "share": 0.85,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -90784,7 +91011,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.49,
-          "share": 0.91,
+          "share": 0.82,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -90814,7 +91041,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.16,
-          "share": 0.73,
+          "share": 0.66,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -90839,7 +91066,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.14,
-          "share": 0.72,
+          "share": 0.65,
           "evidence": {
             "weapon": "Frenzy",
             "category": "Sidearm",
@@ -90869,7 +91096,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.14,
-          "share": 0.72,
+          "share": 0.65,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -90895,7 +91122,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.14,
-          "share": 0.72,
+          "share": 0.65,
           "evidence": {
             "weapon": "Frenzy",
             "category": "Sidearm",
@@ -90921,7 +91148,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.01,
-          "share": 0.65,
+          "share": 0.59,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -90951,7 +91178,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.98,
-          "share": 0.64,
+          "share": 0.58,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -90979,7 +91206,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.72,
-          "share": 0.54,
+          "share": 0.49,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -91008,7 +91235,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.71,
-          "share": 0.53,
+          "share": 0.48,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -91034,7 +91261,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.69,
-          "share": 0.52,
+          "share": 0.48,
           "evidence": {
             "weapon": "Sheriff",
             "category": "Sidearm",
@@ -91061,10 +91288,10 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/0f4b0478-4759-911d-c44b-2a907534789d/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "plankton",
-          "points": 10,
+          "tier": "schooler",
+          "points": 30,
           "score": 7.64,
-          "share": 0.51,
+          "share": 0.46,
           "evidence": {
             "weapon": "Ares",
             "category": "Machine gun",
@@ -91091,10 +91318,10 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/759bca71-4764-19f8-8890-239eedb78fa3/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "plankton",
-          "points": 10,
+          "tier": "schooler",
+          "points": 30,
           "score": 7.64,
-          "share": 0.51,
+          "share": 0.46,
           "evidence": {
             "weapon": "Ares",
             "category": "Machine gun",
@@ -91117,10 +91344,10 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/7da96a2a-43ce-91c2-28f9-0c95529d133e/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "plankton",
-          "points": 10,
+          "tier": "schooler",
+          "points": 30,
           "score": 7.64,
-          "share": 0.51,
+          "share": 0.46,
           "evidence": {
             "weapon": "Bucky",
             "category": "Shotgun",
@@ -91142,10 +91369,10 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/b36dad11-4105-6c08-0486-17ba96d0f2a4/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "plankton",
-          "points": 10,
+          "tier": "schooler",
+          "points": 30,
           "score": 7.64,
-          "share": 0.51,
+          "share": 0.46,
           "evidence": {
             "weapon": "Shorty",
             "category": "Sidearm",
@@ -91170,7 +91397,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.63,
-          "share": 0.5,
+          "share": 0.46,
           "evidence": {
             "weapon": "Bucky",
             "category": "Shotgun",
@@ -91197,7 +91424,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.52,
-          "share": 0.47,
+          "share": 0.42,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -91228,7 +91455,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.51,
-          "share": 0.46,
+          "share": 0.42,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -91258,7 +91485,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.51,
-          "share": 0.46,
+          "share": 0.42,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -91286,7 +91513,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.5,
-          "share": 0.46,
+          "share": 0.42,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -91313,7 +91540,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.49,
-          "share": 0.46,
+          "share": 0.41,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -91343,7 +91570,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.48,
-          "share": 0.45,
+          "share": 0.41,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -91365,7 +91592,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.46,
-          "share": 0.45,
+          "share": 0.41,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -91392,7 +91619,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.37,
-          "share": 0.42,
+          "share": 0.38,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -91422,7 +91649,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.37,
-          "share": 0.42,
+          "share": 0.38,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -91451,7 +91678,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.34,
-          "share": 0.41,
+          "share": 0.37,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -91478,7 +91705,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.17,
-          "share": 0.36,
+          "share": 0.33,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -91508,7 +91735,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.17,
-          "share": 0.36,
+          "share": 0.33,
           "evidence": {
             "weapon": "Marshal",
             "category": "Sniper",
@@ -91538,7 +91765,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.17,
-          "share": 0.36,
+          "share": 0.33,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -91567,7 +91794,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.17,
-          "share": 0.36,
+          "share": 0.33,
           "evidence": {
             "weapon": "Judge",
             "category": "Shotgun",
@@ -91597,7 +91824,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.17,
-          "share": 0.36,
+          "share": 0.33,
           "evidence": {
             "weapon": "Marshal",
             "category": "Sniper",
@@ -91626,7 +91853,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.17,
-          "share": 0.36,
+          "share": 0.33,
           "evidence": {
             "weapon": "Odin",
             "category": "Machine gun",
@@ -91656,7 +91883,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.14,
-          "share": 0.36,
+          "share": 0.33,
           "evidence": {
             "weapon": "Frenzy",
             "category": "Sidearm",
@@ -91686,7 +91913,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.14,
-          "share": 0.36,
+          "share": 0.33,
           "evidence": {
             "weapon": "Stinger",
             "category": "SMG",
@@ -91715,7 +91942,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.71,
-          "share": 0.27,
+          "share": 0.24,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -91745,7 +91972,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.71,
-          "share": 0.27,
+          "share": 0.24,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -91772,7 +91999,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.68,
-          "share": 0.26,
+          "share": 0.24,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -91794,7 +92021,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.67,
-          "share": 0.26,
+          "share": 0.23,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -91816,7 +92043,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.65,
-          "share": 0.25,
+          "share": 0.23,
           "evidence": {
             "weapon": "Ares",
             "category": "Machine gun",
@@ -91846,7 +92073,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.65,
-          "share": 0.25,
+          "share": 0.23,
           "evidence": {
             "weapon": "Bucky",
             "category": "Shotgun",
@@ -91876,7 +92103,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.47,
-          "share": 0.22,
+          "share": 0.2,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -91904,7 +92131,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.47,
-          "share": 0.22,
+          "share": 0.2,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -91926,7 +92153,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.46,
-          "share": 0.22,
+          "share": 0.2,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -91953,7 +92180,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.37,
-          "share": 0.21,
+          "share": 0.19,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -91982,7 +92209,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.34,
-          "share": 0.21,
+          "share": 0.19,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -92009,7 +92236,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.34,
-          "share": 0.21,
+          "share": 0.19,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -92038,7 +92265,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.17,
-          "share": 0.18,
+          "share": 0.17,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -92068,7 +92295,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.17,
-          "share": 0.18,
+          "share": 0.17,
           "evidence": {
             "weapon": "Marshal",
             "category": "Sniper",
@@ -92098,7 +92325,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.15,
-          "share": 0.18,
+          "share": 0.16,
           "evidence": {
             "weapon": "Odin",
             "category": "Machine gun",
@@ -92128,7 +92355,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.15,
-          "share": 0.18,
+          "share": 0.16,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -92156,7 +92383,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.14,
-          "share": 0.18,
+          "share": 0.16,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -92182,7 +92409,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.14,
-          "share": 0.18,
+          "share": 0.16,
           "evidence": {
             "weapon": "Odin",
             "category": "Machine gun",
@@ -92210,7 +92437,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.13,
-          "share": 0.18,
+          "share": 0.16,
           "evidence": {
             "weapon": "Frenzy",
             "category": "Sidearm",
@@ -92240,7 +92467,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.12,
-          "share": 0.18,
+          "share": 0.16,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -92267,7 +92494,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.12,
-          "share": 0.18,
+          "share": 0.16,
           "evidence": {
             "weapon": "Odin",
             "category": "Machine gun",
@@ -92289,7 +92516,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 6.1,
-          "share": 0.17,
+          "share": 0.16,
           "evidence": {
             "weapon": "Frenzy",
             "category": "Sidearm",
@@ -92311,7 +92538,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.99,
-          "share": 0.16,
+          "share": 0.15,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -92341,7 +92568,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.99,
-          "share": 0.16,
+          "share": 0.15,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -92367,7 +92594,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.97,
-          "share": 0.16,
+          "share": 0.14,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -92395,7 +92622,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 5.95,
-          "share": 0.16,
+          "share": 0.14,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -92414,10 +92641,10 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/6d0e7907-45e1-ca59-3bd4-66a454963957/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "schooler",
-          "points": 30,
+          "tier": "rare",
+          "points": 60,
           "score": 5.71,
-          "share": 0.13,
+          "share": 0.12,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -92445,10 +92672,10 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/b6f79657-4a6d-e2ae-3d64-4fbcde2958a4/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "schooler",
-          "points": 30,
+          "tier": "rare",
+          "points": 60,
           "score": 5.71,
-          "share": 0.13,
+          "share": 0.12,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -92478,7 +92705,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.7,
-          "share": 0.13,
+          "share": 0.12,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -92507,7 +92734,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.69,
-          "share": 0.13,
+          "share": 0.12,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -92533,7 +92760,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.67,
-          "share": 0.13,
+          "share": 0.12,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -92556,7 +92783,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.64,
-          "share": 0.13,
+          "share": 0.12,
           "evidence": {
             "weapon": "Ares",
             "category": "Machine gun",
@@ -92587,7 +92814,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.64,
-          "share": 0.13,
+          "share": 0.12,
           "evidence": {
             "weapon": "Bucky",
             "category": "Shotgun",
@@ -92618,7 +92845,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.64,
-          "share": 0.13,
+          "share": 0.12,
           "evidence": {
             "weapon": "Shorty",
             "category": "Sidearm",
@@ -92649,7 +92876,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.63,
-          "share": 0.13,
+          "share": 0.11,
           "evidence": {
             "weapon": "Bucky",
             "category": "Shotgun",
@@ -92679,7 +92906,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.63,
-          "share": 0.13,
+          "share": 0.11,
           "evidence": {
             "weapon": "Sheriff",
             "category": "Sidearm",
@@ -92701,7 +92928,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.62,
-          "share": 0.12,
+          "share": 0.11,
           "evidence": {
             "weapon": "Shorty",
             "category": "Sidearm",
@@ -92727,7 +92954,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.6,
-          "share": 0.12,
+          "share": 0.11,
           "evidence": {
             "weapon": "Bucky",
             "category": "Shotgun",
@@ -92749,7 +92976,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.51,
-          "share": 0.12,
+          "share": 0.11,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -92779,7 +93006,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.51,
-          "share": 0.12,
+          "share": 0.1,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -92809,7 +93036,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.49,
-          "share": 0.11,
+          "share": 0.1,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -92834,7 +93061,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.48,
-          "share": 0.11,
+          "share": 0.1,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -92860,7 +93087,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.48,
-          "share": 0.11,
+          "share": 0.1,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -92884,7 +93111,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.47,
-          "share": 0.11,
+          "share": 0.1,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -92907,7 +93134,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.47,
-          "share": 0.11,
+          "share": 0.1,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -92929,7 +93156,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.45,
-          "share": 0.11,
+          "share": 0.1,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -92957,7 +93184,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.35,
-          "share": 0.1,
+          "share": 0.09,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -92983,7 +93210,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.33,
-          "share": 0.1,
+          "share": 0.09,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -93012,7 +93239,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.32,
-          "share": 0.1,
+          "share": 0.09,
           "evidence": {
             "weapon": "Classic",
             "category": "Sidearm",
@@ -93034,7 +93261,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.31,
-          "share": 0.1,
+          "share": 0.09,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -93056,7 +93283,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.13,
-          "share": 0.09,
+          "share": 0.08,
           "evidence": {
             "weapon": "Frenzy",
             "category": "Sidearm",
@@ -93087,7 +93314,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.12,
-          "share": 0.09,
+          "share": 0.08,
           "evidence": {
             "weapon": "Marshal",
             "category": "Sniper",
@@ -93109,7 +93336,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.11,
-          "share": 0.09,
+          "share": 0.08,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -93131,7 +93358,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.11,
-          "share": 0.09,
+          "share": 0.08,
           "evidence": {
             "weapon": "Guardian",
             "category": "Rifle",
@@ -93154,7 +93381,7 @@
           "tier": "rare",
           "points": 60,
           "score": 5.1,
-          "share": 0.09,
+          "share": 0.08,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -93176,7 +93403,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.97,
-          "share": 0.08,
+          "share": 0.07,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -93201,7 +93428,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.96,
-          "share": 0.08,
+          "share": 0.07,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -93228,7 +93455,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.95,
-          "share": 0.08,
+          "share": 0.07,
           "evidence": {
             "weapon": "Operator",
             "category": "Sniper",
@@ -93250,7 +93477,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.77,
-          "share": 0.07,
+          "share": 0.06,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -93272,7 +93499,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.68,
-          "share": 0.07,
+          "share": 0.06,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -93457,7 +93684,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.49,
-          "share": 0.06,
+          "share": 0.05,
           "evidence": {
             "weapon": "Phantom",
             "category": "Rifle",
@@ -93481,7 +93708,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.47,
-          "share": 0.06,
+          "share": 0.05,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -93511,7 +93738,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.47,
-          "share": 0.06,
+          "share": 0.05,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -93541,7 +93768,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.45,
-          "share": 0.06,
+          "share": 0.05,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -93566,7 +93793,7 @@
           "tier": "rare",
           "points": 60,
           "score": 4.44,
-          "share": 0.06,
+          "share": 0.05,
           "evidence": {
             "weapon": "Spectre",
             "category": "SMG",
@@ -93637,8 +93864,8 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/1c1ea3cf-4146-de0f-7e6a-828f68f0bb63/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "rare",
-          "points": 60,
+          "tier": "deep_cut",
+          "points": 85,
           "score": 4.35,
           "share": 0.05,
           "evidence": {
@@ -94196,7 +94423,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.41,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Judge",
             "category": "Shotgun",
@@ -94218,7 +94445,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.39,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Bulldog",
             "category": "Rifle",
@@ -94240,7 +94467,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 3.33,
-          "share": 0.03,
+          "share": 0.02,
           "evidence": {
             "weapon": "Ghost",
             "category": "Sidearm",
@@ -94414,7 +94641,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.62,
-          "share": 0.02,
+          "share": 0.01,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -94440,7 +94667,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.61,
-          "share": 0.02,
+          "share": 0.01,
           "evidence": {
             "weapon": "Ares",
             "category": "Machine gun",
@@ -94464,7 +94691,7 @@
           "tier": "one_in_a_krillion",
           "points": 100,
           "score": 2.61,
-          "share": 0.02,
+          "share": 0.01,
           "evidence": {
             "weapon": "Shorty",
             "category": "Sidearm",
@@ -99678,7 +99905,7 @@
               "Masters Tokyo 2023"
             ],
             "IGL at": [
-              "(earlier years)"
+              "VCT '26 EMEA Stage 2"
             ]
           }
         },
@@ -99771,7 +99998,8 @@
               "Masters Berlin 2021"
             ],
             "IGL at": [
-              "Champions 2026"
+              "Champions 2026",
+              "VCT '26 EMEA Stage 2"
             ]
           }
         },
@@ -99837,7 +100065,8 @@
               "Champions 2026"
             ],
             "IGL at": [
-              "Champions 2026"
+              "Champions 2026",
+              "VCT '26 Americas Stage 2"
             ]
           }
         },
@@ -113114,7 +113343,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.1,
-          "share": 8.93,
+          "share": 8.94,
           "evidence": {
             "tier1_events": 22,
             "international_events": 12,
@@ -113146,7 +113375,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.1,
-          "share": 8.93,
+          "share": 8.94,
           "evidence": {
             "tier1_events": 21,
             "international_events": 11,
@@ -113426,14 +113655,13 @@
           "score": 7.1,
           "share": 2.23,
           "evidence": {
-            "tier1_events": 14,
+            "tier1_events": 13,
             "international_events": 5,
             "international_wins": [],
             "VCT EMEA events": [
               "VCT '25 EMEA Stage 2",
               "VCT '26 EMEA Kickoff",
               "VCT '26 EMEA Stage 1",
-              "VCT '26 EMEA Stage 2",
               "VCT 2024: EMEA Kickoff",
               "VCT 2024: EMEA Stage 1",
               "VCT 2024: EMEA Stage 2",
@@ -114969,28 +115197,6 @@
           }
         },
         {
-          "id": "wayne",
-          "aliases": [
-            "wayne"
-          ],
-          "icon": null,
-          "source": "https://liquipedia.net/valorant/Wayne",
-          "tier": "schooler",
-          "points": 30,
-          "score": 2.35,
-          "share": 0.08,
-          "evidence": {
-            "tier1_events": 4,
-            "international_events": 1,
-            "international_wins": [],
-            "VCT EMEA events": [
-              "VCT '26 EMEA Kickoff",
-              "VCT '26 EMEA Stage 1",
-              "VCT '26 EMEA Stage 2"
-            ]
-          }
-        },
-        {
           "id": "penny",
           "aliases": [
             "penny"
@@ -115079,29 +115285,6 @@
           }
         },
         {
-          "id": "Veqaj",
-          "aliases": [
-            "veqaj"
-          ],
-          "icon": null,
-          "source": "https://liquipedia.net/valorant/Veqaj",
-          "tier": "schooler",
-          "points": 30,
-          "score": 2.27,
-          "share": 0.08,
-          "evidence": {
-            "tier1_events": 4,
-            "international_events": 0,
-            "international_wins": [],
-            "VCT EMEA events": [
-              "VCT '25 EMEA Stage 2",
-              "VCT '26 EMEA Kickoff",
-              "VCT '26 EMEA Stage 1",
-              "VCT '26 EMEA Stage 2"
-            ]
-          }
-        },
-        {
           "id": "Izzy",
           "aliases": [
             "izzy"
@@ -115140,6 +115323,27 @@
             "VCT EMEA events": [
               "VCT '26 EMEA Stage 1",
               "VCT '26 EMEA Stage 2"
+            ]
+          }
+        },
+        {
+          "id": "wayne",
+          "aliases": [
+            "wayne"
+          ],
+          "icon": null,
+          "source": "https://liquipedia.net/valorant/Wayne",
+          "tier": "schooler",
+          "points": 30,
+          "score": 2.23,
+          "share": 0.08,
+          "evidence": {
+            "tier1_events": 3,
+            "international_events": 1,
+            "international_wins": [],
+            "VCT EMEA events": [
+              "VCT '26 EMEA Kickoff",
+              "VCT '26 EMEA Stage 1"
             ]
           }
         },
@@ -115384,6 +115588,28 @@
               "VCT '25 EMEA Stage 2",
               "VCT '26 EMEA Kickoff",
               "VCT '26 EMEA Stage 2"
+            ]
+          }
+        },
+        {
+          "id": "Veqaj",
+          "aliases": [
+            "veqaj"
+          ],
+          "icon": null,
+          "source": "https://liquipedia.net/valorant/Veqaj",
+          "tier": "rare",
+          "points": 60,
+          "score": 2.15,
+          "share": 0.07,
+          "evidence": {
+            "tier1_events": 3,
+            "international_events": 0,
+            "international_wins": [],
+            "VCT EMEA events": [
+              "VCT '25 EMEA Stage 2",
+              "VCT '26 EMEA Kickoff",
+              "VCT '26 EMEA Stage 1"
             ]
           }
         },
@@ -125867,6 +126093,36 @@
       "pool": "skins",
       "answers": [
         {
+          "id": "Prime Outlaw",
+          "aliases": [
+            "prime",
+            "prime outlaw",
+            "primeoutlaw"
+          ],
+          "icon": "https://media.valorant-api.com/weaponskins/d7ee9fd0-4beb-9906-1b56-3691bdb6f228/displayicon.png",
+          "source": "valorant-api.com",
+          "tier": "plankton",
+          "points": 10,
+          "score": 9.66,
+          "share": 48.87,
+          "evidence": {
+            "weapon": "Outlaw",
+            "category": "Sniper",
+            "edition": "Premium",
+            "collection": "Prime",
+            "obtained": "Store (VP)",
+            "colors": [
+              "Orange",
+              "Yellow"
+            ],
+            "upgrades": [
+              "Sound effects",
+              "Animation",
+              "Finisher"
+            ]
+          }
+        },
+        {
           "id": "RGX 11z Pro Outlaw",
           "aliases": [
             "rgx 11z pro",
@@ -125879,7 +126135,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.71,
-          "share": 49.31,
+          "share": 25.21,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -125911,7 +126167,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.7,
-          "share": 24.4,
+          "share": 12.47,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -125942,7 +126198,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 5.7,
-          "share": 6.1,
+          "share": 3.12,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -125973,7 +126229,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 4.71,
-          "share": 3.09,
+          "share": 1.58,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126003,10 +126259,10 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/ca2dd4ea-4e12-e676-84bc-0b977a23ac24/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "plankton",
-          "points": 10,
+          "tier": "schooler",
+          "points": 30,
           "score": 3.98,
-          "share": 1.86,
+          "share": 0.95,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126037,7 +126293,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.88,
-          "share": 1.74,
+          "share": 0.89,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126060,7 +126316,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.65,
-          "share": 1.48,
+          "share": 0.76,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126091,7 +126347,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.59,
-          "share": 1.42,
+          "share": 0.72,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126114,7 +126370,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.56,
-          "share": 1.39,
+          "share": 0.71,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126138,7 +126394,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 3.09,
-          "share": 1.0,
+          "share": 0.51,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126164,10 +126420,10 @@
           ],
           "icon": "https://media.valorant-api.com/weaponskins/b3cdf3a4-4547-f73a-f8aa-f390c1d3f42c/displayicon.png",
           "source": "valorant-api.com",
-          "tier": "schooler",
-          "points": 30,
+          "tier": "rare",
+          "points": 60,
           "score": 3.08,
-          "share": 1.0,
+          "share": 0.51,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126194,7 +126450,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.08,
-          "share": 0.99,
+          "share": 0.51,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126220,7 +126476,7 @@
           "tier": "rare",
           "points": 60,
           "score": 3.08,
-          "share": 0.99,
+          "share": 0.51,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126243,7 +126499,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.62,
-          "share": 0.73,
+          "share": 0.37,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126270,7 +126526,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.59,
-          "share": 0.71,
+          "share": 0.36,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126297,7 +126553,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.56,
-          "share": 0.69,
+          "share": 0.36,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126324,7 +126580,7 @@
           "tier": "rare",
           "points": 60,
           "score": 2.55,
-          "share": 0.69,
+          "share": 0.35,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126347,7 +126603,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.54,
-          "share": 0.69,
+          "share": 0.35,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126371,7 +126627,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 2.54,
-          "share": 0.69,
+          "share": 0.35,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126394,7 +126650,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 1.59,
-          "share": 0.36,
+          "share": 0.18,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126421,7 +126677,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 1.54,
-          "share": 0.34,
+          "share": 0.18,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -126444,7 +126700,7 @@
           "tier": "one_in_a_krillion",
           "points": 100,
           "score": 1.54,
-          "share": 0.34,
+          "share": 0.18,
           "evidence": {
             "weapon": "Outlaw",
             "category": "Sniper",
@@ -129060,7 +129316,7 @@
             "international_wins": [
               "Masters Berlin 2021"
             ],
-            "VCT prize money (est.)": "$164,286"
+            "VCT prize money (est.)": "$168,000"
           }
         },
         {
@@ -129468,10 +129724,10 @@
           "score": 6.8,
           "share": 0.66,
           "evidence": {
-            "tier1_events": 14,
+            "tier1_events": 13,
             "international_events": 5,
             "international_wins": [],
-            "VCT prize money (est.)": "$126,286"
+            "VCT prize money (est.)": "$117,000"
           }
         },
         {
@@ -133478,7 +133734,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.2,
-          "share": 73.35,
+          "share": 73.42,
           "evidence": {
             "tier1_events": 14,
             "international_events": 5,
@@ -133497,7 +133753,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 4.3,
-          "share": 9.83,
+          "share": 9.84,
           "evidence": {
             "tier1_events": 12,
             "international_events": 5,
@@ -133518,23 +133774,6 @@
           "evidence": {
             "tier1_events": 4,
             "international_events": 1,
-            "international_wins": []
-          }
-        },
-        {
-          "id": "Veqaj",
-          "aliases": [
-            "veqaj"
-          ],
-          "icon": null,
-          "source": "https://liquipedia.net/valorant/Veqaj",
-          "tier": "schooler",
-          "points": 30,
-          "score": 2.07,
-          "share": 2.09,
-          "evidence": {
-            "tier1_events": 4,
-            "international_events": 0,
             "international_wins": []
           }
         },
@@ -133580,6 +133819,23 @@
           ],
           "icon": null,
           "source": "https://liquipedia.net/valorant/Qpert",
+          "tier": "schooler",
+          "points": 30,
+          "score": 2.0,
+          "share": 2.0,
+          "evidence": {
+            "tier1_events": 3,
+            "international_events": 0,
+            "international_wins": []
+          }
+        },
+        {
+          "id": "Veqaj",
+          "aliases": [
+            "veqaj"
+          ],
+          "icon": null,
+          "source": "https://liquipedia.net/valorant/Veqaj",
           "tier": "schooler",
           "points": 30,
           "score": 2.0,
@@ -133654,7 +133910,7 @@
           "tier": "deep_cut",
           "points": 85,
           "score": 1.13,
-          "share": 1.09,
+          "share": 1.1,
           "evidence": {
             "tier1_events": 2,
             "international_events": 0,
@@ -133672,7 +133928,7 @@
           "tier": "one_in_a_krillion",
           "points": 100,
           "score": 1.07,
-          "share": 1.04,
+          "share": 1.05,
           "evidence": {
             "tier1_events": 3,
             "international_events": 2,
@@ -143503,7 +143759,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 11.73,
-          "share": 15.35,
+          "share": 15.33,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -143533,8 +143789,8 @@
           "source": "valorant-api.com",
           "tier": "plankton",
           "points": 10,
-          "score": 11.71,
-          "share": 15.17,
+          "score": 11.72,
+          "share": 15.28,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -143565,7 +143821,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.77,
-          "share": 7.91,
+          "share": 7.9,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -143597,7 +143853,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.77,
-          "share": 7.89,
+          "share": 7.88,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -143629,7 +143885,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.76,
-          "share": 7.81,
+          "share": 7.8,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -143660,7 +143916,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.76,
-          "share": 3.91,
+          "share": 3.9,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -143691,7 +143947,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.76,
-          "share": 3.91,
+          "share": 3.9,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -143723,7 +143979,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.76,
-          "share": 3.91,
+          "share": 3.9,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -143938,7 +144194,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 8.72,
-          "share": 1.91,
+          "share": 1.9,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -144058,7 +144314,7 @@
           "tier": "schooler",
           "points": 30,
           "score": 7.72,
-          "share": 0.96,
+          "share": 0.95,
           "evidence": {
             "weapon": "Vandal",
             "category": "Rifle",
@@ -146753,7 +147009,7 @@
               "1,000+ credits",
               "2,000+ credits"
             ],
-            "wall_penetration": "Medium"
+            "wall_penetration": "High"
           }
         },
         {
@@ -146959,15 +147215,6 @@
     }
   ],
   "schedule": {
-    "2026-12-08": [
-      "concuss_ability",
-      "passive_ability",
-      "haven_callout",
-      "champions_winner",
-      "played_china",
-      "played_pacific",
-      "team_secret"
-    ],
     "2026-12-09": [
       "slow_ability",
       "smoke_ability",
@@ -147237,6 +147484,15 @@
       "japan",
       "played_pacific",
       "team_secret"
+    ],
+    "2027-01-08": [
+      "odin_skin",
+      "classic_skin",
+      "corrode_callout",
+      "played_china",
+      "champions_winner",
+      "vct_mvp",
+      "igl_americas"
     ]
   }
 }
