@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11",
-  "data_generated": "2026-12-11",
+  "generated": "2026-12-12",
+  "data_generated": "2026-12-12",
   "game_version": "13.11.00.6022148",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -147215,15 +147215,6 @@
     }
   ],
   "schedule": {
-    "2026-12-09": [
-      "slow_ability",
-      "smoke_ability",
-      "lotus_callout",
-      "abyss_callout",
-      "igl_americas",
-      "furia",
-      "vct_mvp"
-    ],
     "2026-12-10": [
       "movement_ability",
       "wall_ability",
@@ -147493,6 +147484,15 @@
       "champions_winner",
       "vct_mvp",
       "igl_americas"
+    ],
+    "2027-01-09": [
+      "breeze_callout",
+      "split_callout",
+      "vandal_skin",
+      "intl_team",
+      "furia",
+      "global_esports",
+      "russia"
     ]
   }
 }

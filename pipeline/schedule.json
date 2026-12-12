@@ -791,6 +791,18 @@
     "igl_americas"
    ],
    "pinned": false
+  },
+  "2027-01-09": {
+   "prompts": [
+    "breeze_callout",
+    "split_callout",
+    "vandal_skin",
+    "intl_team",
+    "furia",
+    "global_esports",
+    "russia"
+   ],
+   "pinned": false
   }
  }
 }
