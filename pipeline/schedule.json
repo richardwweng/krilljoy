@@ -803,6 +803,18 @@
     "russia"
    ],
    "pinned": false
+  },
+  "2027-01-10": {
+   "prompts": [
+    "bulldog_skin",
+    "any_agent",
+    "sunset_callout",
+    "stinger_skin",
+    "igl_emea",
+    "lockin",
+    "intl_winner"
+   ],
+   "pinned": false
   }
  }
 }
