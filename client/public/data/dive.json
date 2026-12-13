@@ -147215,15 +147215,6 @@
     }
   ],
   "schedule": {
-    "2026-12-11": [
-      "initiator_ability",
-      "a_callout",
-      "shorty_skin",
-      "ghost_skin",
-      "intl_winner",
-      "team_liquid",
-      "igl_emea"
-    ],
     "2026-12-12": [
       "contract_skin",
       "operator_skin",
@@ -147493,6 +147484,15 @@
       "igl_emea",
       "lockin",
       "intl_winner"
+    ],
+    "2027-01-11": [
+      "sheriff_skin",
+      "any_ability",
+      "premium_skin",
+      "team_liquid",
+      "brazil_champions",
+      "igl_pacific",
+      "champions_2021"
     ]
   }
 }

@@ -815,6 +815,18 @@
     "intl_winner"
    ],
    "pinned": false
+  },
+  "2027-01-11": {
+   "prompts": [
+    "sheriff_skin",
+    "any_ability",
+    "premium_skin",
+    "team_liquid",
+    "brazil_champions",
+    "igl_pacific",
+    "champions_2021"
+   ],
+   "pinned": false
   }
  }
 }
