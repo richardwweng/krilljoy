@@ -827,6 +827,30 @@
     "champions_2021"
    ],
    "pinned": false
+  },
+  "2027-01-12": {
+   "prompts": [
+    "gun_2000",
+    "damage_ability",
+    "ares_skin",
+    "canada",
+    "china",
+    "korea",
+    "turkey"
+   ],
+   "pinned": false
+  },
+  "2027-01-13": {
+   "prompts": [
+    "sheriff_vp",
+    "duelist_ult",
+    "ultra_skin",
+    "madrid_2024",
+    "philippines",
+    "taiwan",
+    "igl_china"
+   ],
+   "pinned": false
   }
  }
 }
