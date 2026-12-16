@@ -147215,15 +147215,6 @@
     }
   ],
   "schedule": {
-    "2026-12-14": [
-      "bucky_skin",
-      "frenzy_skin",
-      "bind_callout",
-      "mibr",
-      "turkey",
-      "philippines",
-      "igl_china"
-    ],
     "2026-12-15": [
       "mid_callout",
       "ascent_callout",
@@ -147493,6 +147484,15 @@
       "philippines",
       "taiwan",
       "igl_china"
+    ],
+    "2027-01-14": [
+      "phantom_finisher",
+      "trap_ability",
+      "marshal_skin",
+      "info_ability",
+      "mibr",
+      "fpx",
+      "usa_intl"
     ]
   }
 }

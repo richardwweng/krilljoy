@@ -851,6 +851,18 @@
     "igl_china"
    ],
    "pinned": false
+  },
+  "2027-01-14": {
+   "prompts": [
+    "phantom_finisher",
+    "trap_ability",
+    "marshal_skin",
+    "info_ability",
+    "mibr",
+    "fpx",
+    "usa_intl"
+   ],
+   "pinned": false
   }
  }
 }
