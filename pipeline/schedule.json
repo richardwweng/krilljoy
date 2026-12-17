@@ -863,6 +863,18 @@
     "usa_intl"
    ],
    "pinned": false
+  },
+  "2027-01-15": {
+   "prompts": [
+    "vandal_finisher",
+    "pink_skin",
+    "gun_under_1000",
+    "heal_ability",
+    "sentinels",
+    "kru",
+    "champions_2026"
+   ],
+   "pinned": false
   }
  }
 }

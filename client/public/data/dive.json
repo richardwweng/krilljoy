@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16",
-  "data_generated": "2026-12-16",
+  "generated": "2026-12-17",
+  "data_generated": "2026-12-17",
   "game_version": "13.11.00.6022148",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -147215,15 +147215,6 @@
     }
   ],
   "schedule": {
-    "2026-12-15": [
-      "mid_callout",
-      "ascent_callout",
-      "melee_skin",
-      "ultimate",
-      "sentinels",
-      "taiwan",
-      "usa_intl"
-    ],
     "2026-12-16": [
       "icebox_callout",
       "summit_callout",
@@ -147493,6 +147484,15 @@
       "mibr",
       "fpx",
       "usa_intl"
+    ],
+    "2027-01-15": [
+      "vandal_finisher",
+      "pink_skin",
+      "gun_under_1000",
+      "heal_ability",
+      "sentinels",
+      "kru",
+      "champions_2026"
     ]
   }
 }
