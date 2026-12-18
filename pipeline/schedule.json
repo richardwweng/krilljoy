@@ -875,6 +875,18 @@
     "champions_2026"
    ],
    "pinned": false
+  },
+  "2027-01-16": {
+   "prompts": [
+    "gold_skin",
+    "purple_phantom",
+    "flash_ability",
+    "masters_winner",
+    "usa",
+    "champions_2024",
+    "played_emea"
+   ],
+   "pinned": false
   }
  }
 }

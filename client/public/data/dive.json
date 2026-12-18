@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17",
-  "data_generated": "2026-12-17",
+  "generated": "2026-12-18",
+  "data_generated": "2026-12-18",
   "game_version": "13.11.00.6022148",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -50935,7 +50935,7 @@
           }
         },
         {
-          "id": "endoistzin",
+          "id": "endoist",
           "aliases": [
             "endoist",
             "endoistzin"
@@ -100650,6 +100650,8 @@
             "international_wins": [],
             "IGL at": [
               "Champions 2026",
+              "VCT '26 China Kickoff",
+              "VCT '26 China Stage 1",
               "VCT '26 China Stage 2"
             ]
           }
@@ -108331,7 +108333,7 @@
           }
         },
         {
-          "id": "endoistzin",
+          "id": "endoist",
           "aliases": [
             "endoist",
             "endoistzin"
@@ -131114,7 +131116,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 10.4,
-          "share": 33.31,
+          "share": 33.34,
           "evidence": {
             "tier1_events": 10,
             "international_events": 6,
@@ -131134,7 +131136,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 9.2,
-          "share": 14.5,
+          "share": 14.51,
           "evidence": {
             "tier1_events": 18,
             "international_events": 8,
@@ -131155,7 +131157,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 8.6,
-          "share": 9.57,
+          "share": 9.58,
           "evidence": {
             "tier1_events": 21,
             "international_events": 12,
@@ -131174,7 +131176,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.8,
-          "share": 5.49,
+          "share": 5.5,
           "evidence": {
             "tier1_events": 23,
             "international_events": 13,
@@ -131193,7 +131195,7 @@
           "tier": "plankton",
           "points": 10,
           "score": 7.5,
-          "share": 4.46,
+          "share": 4.47,
           "evidence": {
             "tier1_events": 2,
             "international_events": 1,
@@ -131484,8 +131486,8 @@
           ],
           "icon": null,
           "source": "https://liquipedia.net/valorant/Zombs",
-          "tier": "plankton",
-          "points": 10,
+          "tier": "schooler",
+          "points": 30,
           "score": 4.2,
           "share": 0.45,
           "evidence": {
@@ -131956,24 +131958,6 @@
           ],
           "icon": null,
           "source": "https://liquipedia.net/valorant/Azury",
-          "tier": "rare",
-          "points": 60,
-          "score": 1.87,
-          "share": 0.09,
-          "evidence": {
-            "tier1_events": 1,
-            "international_events": 0,
-            "international_wins": []
-          }
-        },
-        {
-          "id": "endoistzin",
-          "aliases": [
-            "endoist",
-            "endoistzin"
-          ],
-          "icon": null,
-          "source": "https://liquipedia.net/valorant/Endoistzin",
           "tier": "rare",
           "points": 60,
           "score": 1.87,
@@ -147215,15 +147199,6 @@
     }
   ],
   "schedule": {
-    "2026-12-16": [
-      "icebox_callout",
-      "summit_callout",
-      "sentinel_ability",
-      "exclusive_skin",
-      "fpx",
-      "masters_winner",
-      "kru"
-    ],
     "2026-12-17": [
       "guardian_skin",
       "any_weapon",
@@ -147493,6 +147468,15 @@
       "sentinels",
       "kru",
       "champions_2026"
+    ],
+    "2027-01-16": [
+      "gold_skin",
+      "purple_phantom",
+      "flash_ability",
+      "masters_winner",
+      "usa",
+      "champions_2024",
+      "played_emea"
     ]
   }
 }
