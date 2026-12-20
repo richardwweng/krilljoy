@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19",
-  "data_generated": "2026-12-19",
+  "generated": "2026-12-20",
+  "data_generated": "2026-12-20",
   "game_version": "13.11.00.6022148",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -147199,15 +147199,6 @@
     }
   ],
   "schedule": {
-    "2026-12-18": [
-      "val_creator",
-      "pearl_callout",
-      "spectre_skin",
-      "duelist_ability",
-      "brazil",
-      "thailand",
-      "bbl"
-    ],
     "2026-12-19": [
       "classic_skin",
       "breeze_callout",
@@ -147477,6 +147468,15 @@
       "toronto_2025",
       "brazil",
       "bbl"
+    ],
+    "2027-01-18": [
+      "concuss_ability",
+      "passive_ability",
+      "red_vandal",
+      "lotus_callout",
+      "earn_team_500k",
+      "name_digit",
+      "name_z"
     ]
   }
 }

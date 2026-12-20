@@ -899,6 +899,18 @@
     "bbl"
    ],
    "pinned": false
+  },
+  "2027-01-18": {
+   "prompts": [
+    "concuss_ability",
+    "passive_ability",
+    "red_vandal",
+    "lotus_callout",
+    "earn_team_500k",
+    "name_digit",
+    "name_z"
+   ],
+   "pinned": false
   }
  }
 }
