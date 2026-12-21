@@ -911,6 +911,18 @@
     "name_z"
    ],
    "pinned": false
+  },
+  "2027-01-19": {
+   "prompts": [
+    "slow_ability",
+    "smoke_ability",
+    "abyss_callout",
+    "earn_player_250k",
+    "team_digit",
+    "earn_player_100k",
+    "played_americas"
+   ],
+   "pinned": false
   }
  }
 }
