@@ -923,6 +923,18 @@
     "played_americas"
    ],
    "pinned": false
+  },
+  "2027-01-20": {
+   "prompts": [
+    "movement_ability",
+    "judge_skin",
+    "wall_ability",
+    "ghost_skin",
+    "name_x",
+    "vct_igl",
+    "name_q"
+   ],
+   "pinned": false
   }
  }
 }
