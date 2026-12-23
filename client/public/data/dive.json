@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22",
-  "data_generated": "2026-12-22",
+  "generated": "2026-12-23",
+  "data_generated": "2026-12-23",
   "game_version": "13.11.00.6022148",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -147199,15 +147199,6 @@
     }
   ],
   "schedule": {
-    "2026-12-21": [
-      "stinger_skin",
-      "sheriff_skin",
-      "sunset_callout",
-      "any_ability",
-      "name_q",
-      "earn_player_100k",
-      "played_americas"
-    ],
     "2026-12-22": [
       "ares_skin",
       "premium_skin",
@@ -147477,6 +147468,15 @@
       "name_x",
       "vct_igl",
       "name_q"
+    ],
+    "2027-01-21": [
+      "b_callout",
+      "initiator_ability",
+      "shorty_skin",
+      "korea_masters",
+      "japan",
+      "champions_2022",
+      "played_pacific"
     ]
   }
 }

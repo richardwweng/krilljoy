@@ -935,6 +935,18 @@
     "name_q"
    ],
    "pinned": false
+  },
+  "2027-01-21": {
+   "prompts": [
+    "b_callout",
+    "initiator_ability",
+    "shorty_skin",
+    "korea_masters",
+    "japan",
+    "champions_2022",
+    "played_pacific"
+   ],
+   "pinned": false
   }
  }
 }
