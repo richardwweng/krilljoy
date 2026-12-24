@@ -947,6 +947,18 @@
     "played_pacific"
    ],
    "pinned": false
+  },
+  "2027-01-22": {
+   "prompts": [
+    "a_callout",
+    "any_map",
+    "controller_ability",
+    "team_secret",
+    "champions_winner",
+    "igl_americas",
+    "played_china"
+   ],
+   "pinned": false
   }
  }
 }

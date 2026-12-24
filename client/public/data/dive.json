@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23",
-  "data_generated": "2026-12-23",
+  "generated": "2026-12-24",
+  "data_generated": "2026-12-24",
   "game_version": "13.11.00.6022148",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -147199,15 +147199,6 @@
     }
   ],
   "schedule": {
-    "2026-12-22": [
-      "ares_skin",
-      "premium_skin",
-      "damage_ability",
-      "gun_2000",
-      "name_x",
-      "vct_igl",
-      "korea_masters"
-    ],
     "2026-12-23": [
       "ultra_skin",
       "sheriff_vp",
@@ -147477,6 +147468,15 @@
       "japan",
       "champions_2022",
       "played_pacific"
+    ],
+    "2027-01-22": [
+      "a_callout",
+      "any_map",
+      "controller_ability",
+      "team_secret",
+      "champions_winner",
+      "igl_americas",
+      "played_china"
     ]
   }
 }
