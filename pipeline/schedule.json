@@ -959,6 +959,18 @@
     "played_china"
    ],
    "pinned": false
+  },
+  "2027-01-23": {
+   "prompts": [
+    "operator_skin",
+    "contract_skin",
+    "bind_callout",
+    "ascent_callout",
+    "vct_mvp",
+    "global_esports",
+    "russia"
+   ],
+   "pinned": false
   }
  }
 }

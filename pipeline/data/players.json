@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "events": [
   {
    "page": "VCT/2026/Stage 2/Masters",
@@ -4071,7 +4071,9 @@
    ],
    "captain": [
     "VCT/2026/Champions",
+    "VCT/2026/China_League/Kickoff",
     "VCT/2026/China_League/Stage_2",
+    "VCT/2026/Stage 1/Masters",
     "VCT/2026/Stage 2/Masters"
    ],
    "mvps": [],
@@ -27570,7 +27572,7 @@
   },
   {
    "page": "Endoistzin",
-   "id": "endoist",
+   "id": "endoistzin",
    "aliases": [
     "endoist",
     "endoistzin"
