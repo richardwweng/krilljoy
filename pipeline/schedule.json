@@ -971,6 +971,18 @@
     "russia"
    ],
    "pinned": false
+  },
+  "2027-01-24": {
+   "prompts": [
+    "phantom_skin",
+    "outlaw_skin",
+    "ultimate",
+    "mid_callout",
+    "intl_team",
+    "furia",
+    "igl_emea"
+   ],
+   "pinned": false
   }
  }
 }

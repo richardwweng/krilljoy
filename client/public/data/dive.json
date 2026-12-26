@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25",
-  "data_generated": "2026-12-25",
+  "generated": "2026-12-26",
+  "data_generated": "2026-12-26",
   "game_version": "13.11.00.6022148",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -147219,15 +147219,6 @@
     }
   ],
   "schedule": {
-    "2026-12-24": [
-      "marshal_skin",
-      "phantom_finisher",
-      "trap_ability",
-      "champions_winner",
-      "played_china",
-      "vct_mvp",
-      "igl_americas"
-    ],
     "2026-12-25": [
       "vandal_finisher",
       "pink_skin",
@@ -147497,6 +147488,15 @@
       "vct_mvp",
       "global_esports",
       "russia"
+    ],
+    "2027-01-24": [
+      "phantom_skin",
+      "outlaw_skin",
+      "ultimate",
+      "mid_callout",
+      "intl_team",
+      "furia",
+      "igl_emea"
     ]
   }
 }
