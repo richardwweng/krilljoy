@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26",
-  "data_generated": "2026-12-26",
+  "generated": "2026-12-27",
+  "data_generated": "2026-12-27",
   "game_version": "13.11.00.6022148",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -147219,15 +147219,6 @@
     }
   ],
   "schedule": {
-    "2026-12-25": [
-      "vandal_finisher",
-      "pink_skin",
-      "info_ability",
-      "furia",
-      "intl_team",
-      "russia",
-      "global_esports"
-    ],
     "2026-12-26": [
       "gold_skin",
       "purple_phantom",
@@ -147497,6 +147488,15 @@
       "intl_team",
       "furia",
       "igl_emea"
+    ],
+    "2027-01-25": [
+      "frenzy_skin",
+      "bucky_skin",
+      "icebox_callout",
+      "any_weapon",
+      "intl_winner",
+      "lockin",
+      "champions_2021"
     ]
   }
 }
