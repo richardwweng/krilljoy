@@ -995,6 +995,18 @@
     "champions_2021"
    ],
    "pinned": false
+  },
+  "2027-01-26": {
+   "prompts": [
+    "melee_skin",
+    "exclusive_skin",
+    "sentinel_ability",
+    "brazil_champions",
+    "igl_pacific",
+    "team_liquid",
+    "turkey"
+   ],
+   "pinned": false
   }
  }
 }
