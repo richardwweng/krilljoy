@@ -1007,6 +1007,18 @@
     "turkey"
    ],
    "pinned": false
+  },
+  "2027-01-27": {
+   "prompts": [
+    "summit_callout",
+    "pearl_callout",
+    "guardian_skin",
+    "spectre_skin",
+    "canada",
+    "korea",
+    "china"
+   ],
+   "pinned": false
   }
  }
 }

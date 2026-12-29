@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28",
-  "data_generated": "2026-12-28",
+  "generated": "2026-12-29",
+  "data_generated": "2026-12-29",
   "game_version": "13.11.00.6022148",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -147219,15 +147219,6 @@
     }
   ],
   "schedule": {
-    "2026-12-27": [
-      "sheriff_finisher",
-      "flash_ability",
-      "pink_knife",
-      "heal_ability",
-      "brazil_champions",
-      "igl_pacific",
-      "champions_2021"
-    ],
     "2026-12-28": [
       "red_vandal",
       "concuss_ability",
@@ -147497,6 +147488,15 @@
       "igl_pacific",
       "team_liquid",
       "turkey"
+    ],
+    "2027-01-27": [
+      "summit_callout",
+      "pearl_callout",
+      "guardian_skin",
+      "spectre_skin",
+      "canada",
+      "korea",
+      "china"
     ]
   }
 }
