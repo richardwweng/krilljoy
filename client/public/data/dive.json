@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29",
-  "data_generated": "2026-12-29",
+  "generated": "2026-12-30",
+  "data_generated": "2026-12-30",
   "game_version": "13.11.00.6022148",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -147219,15 +147219,6 @@
     }
   ],
   "schedule": {
-    "2026-12-28": [
-      "red_vandal",
-      "concuss_ability",
-      "haven_callout",
-      "passive_ability",
-      "korea",
-      "canada",
-      "china"
-    ],
     "2026-12-29": [
       "smoke_ability",
       "slow_ability",
@@ -147497,6 +147488,15 @@
       "canada",
       "korea",
       "china"
+    ],
+    "2027-01-28": [
+      "fracture_callout",
+      "val_creator",
+      "duelist_ability",
+      "corrode_callout",
+      "madrid_2024",
+      "taiwan",
+      "igl_china"
     ]
   }
 }

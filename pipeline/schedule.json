@@ -1019,6 +1019,18 @@
     "china"
    ],
    "pinned": false
+  },
+  "2027-01-28": {
+   "prompts": [
+    "fracture_callout",
+    "val_creator",
+    "duelist_ability",
+    "corrode_callout",
+    "madrid_2024",
+    "taiwan",
+    "igl_china"
+   ],
+   "pinned": false
   }
  }
 }
