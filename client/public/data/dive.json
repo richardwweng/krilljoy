@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30",
-  "data_generated": "2026-12-30",
+  "generated": "2026-12-31",
+  "data_generated": "2026-12-31",
   "game_version": "13.11.00.6022148",
   "attribution": "Pro-scene data from Liquipedia (liquipedia.net), licensed CC BY-SA 3.0. Game data from valorant-api.com.",
   "tier1_definition": "Appeared on a roster at a VCT international event or a franchised VCT league event (2023+).",
@@ -147219,15 +147219,6 @@
     }
   ],
   "schedule": {
-    "2026-12-29": [
-      "smoke_ability",
-      "slow_ability",
-      "abyss_callout",
-      "lotus_callout",
-      "madrid_2024",
-      "philippines",
-      "turkey"
-    ],
     "2026-12-30": [
       "movement_ability",
       "judge_skin",
@@ -147497,6 +147488,15 @@
       "madrid_2024",
       "taiwan",
       "igl_china"
+    ],
+    "2027-01-29": [
+      "classic_skin",
+      "odin_skin",
+      "breeze_callout",
+      "split_callout",
+      "philippines",
+      "mibr",
+      "fpx"
     ]
   }
 }

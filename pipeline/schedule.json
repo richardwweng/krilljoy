@@ -1031,6 +1031,18 @@
     "igl_china"
    ],
    "pinned": false
+  },
+  "2027-01-29": {
+   "prompts": [
+    "classic_skin",
+    "odin_skin",
+    "breeze_callout",
+    "split_callout",
+    "philippines",
+    "mibr",
+    "fpx"
+   ],
+   "pinned": false
   }
  }
 }
