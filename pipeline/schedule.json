@@ -1043,6 +1043,18 @@
     "fpx"
    ],
    "pinned": false
+  },
+  "2027-01-30": {
+   "prompts": [
+    "vandal_skin",
+    "bulldog_skin",
+    "sunset_callout",
+    "usa_intl",
+    "champions_2026",
+    "kru",
+    "sentinels"
+   ],
+   "pinned": false
   }
  }
 }

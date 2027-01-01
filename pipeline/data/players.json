@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "events": [
   {
    "page": "VCT/2026/Stage 2/Masters",
@@ -7287,12 +7287,7 @@
     "VCT/2026/Stage 1/Masters"
    ],
    "wins": [],
-   "captain": [
-    "VCT/2026/EMEA_League/Kickoff",
-    "VCT/2026/EMEA_League/Stage_1",
-    "VCT/2026/EMEA_League/Stage_2",
-    "VCT/2026/Stage 1/Masters"
-   ],
+   "captain": [],
    "mvps": [],
    "teams": {
     "bblesports": [
@@ -7355,7 +7350,12 @@
     "VCT/2026/Stage 1/Masters"
    ],
    "wins": [],
-   "captain": [],
+   "captain": [
+    "VCT/2026/EMEA_League/Kickoff",
+    "VCT/2026/EMEA_League/Stage_1",
+    "VCT/2026/EMEA_League/Stage_2",
+    "VCT/2026/Stage 1/Masters"
+   ],
    "mvps": [],
    "teams": {
     "bblesports": [
