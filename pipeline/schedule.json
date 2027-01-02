@@ -1055,6 +1055,18 @@
     "sentinels"
    ],
    "pinned": false
+  },
+  "2027-01-31": {
+   "prompts": [
+    "stinger_skin",
+    "any_agent",
+    "premium_skin",
+    "champions_2024",
+    "masters_winner",
+    "played_emea",
+    "usa"
+   ],
+   "pinned": false
   }
  }
 }
